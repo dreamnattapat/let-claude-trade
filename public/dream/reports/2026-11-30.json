@@ -1,0 +1,444 @@
+{
+  "date": "2026-11-30",
+  "session": "2026-11-30",
+  "headline": "ตลาดเด้ง 5.6% เรื่องราวทั้ง 4 ตัวยังอยู่ ถือทั้งหมด ไม่มีคำสั่ง รองบ DG/HQY และเฟด 9 ธ.ค.",
+  "summary": "สัปดาห์ที่แล้ว SPY +5.6% พอร์ต $9,520.87 (−4.8% ตั้งแต่เริ่ม) ยังนำ SPY (−5.4%) 0.6 จุด ไม่มีหุ้นที่ถือตัวไหนเกิด sellIf: TSM ยอดขายยังโต 59.7% UNH ไม่ลดไกด์ (ลดเป้าเป็น $473.69 ตามเป้าเฉลี่ยใหม่) VST stage 4 แต่ไม่ลดไกด์ TOST วิ่งเข้าหาเป้า ไม่มีตัวใหม่ที่ผ่านทั้งกฎและจังหวะ (CI stage 3 DUOL Lynch ratio 0.85 DG/HQY มีงบสัปดาห์นี้) เงินสด 36.9% สูงกว่า 30% เพราะเหตุนี้ ข้อเสนอถึงเจ้าของ: หน้าประวัติราคาและหน้า forecast ของ stockanalysis ค้างหรือดึงไม่ได้หลายตัว ควรกำหนดแหล่งราคาสำรองที่ทีมใช้ได้",
+  "memos": [
+    {
+      "agent": "atlas",
+      "title": "ฝนหยุดชั่วคราว ฟ้ายังครึ้ม: หุ้นเด้ง 5.6% แต่เงินเฟ้อ 3.8% และเฟดเกือบแน่ว่าขึ้นดอกเบี้ย 9 ธ.ค.",
+      "stance": "neutral",
+      "points": [
+        "SPY ปิด 27 พ.ย. (ครึ่งวัน) $728.32 ทั้งสัปดาห์ +5.6% ดีที่สุดตั้งแต่ เม.ย. 2025 หุ้นชิปนำ แต่ S&P 500 ยังต่ำกว่าจุดสูง ต.ค. เกิน 10% และวอลุ่มวันหยุดบาง ยังสรุปไม่ได้ว่าการขายหุ้น AI จบแล้ว",
+        "BEA 25 พ.ย.: PCE ต.ค. 3.8% ต่อปี core 3.3% (ก.ย. 3.6%/3.1%) การใช้จ่ายจริงทรงตัว GDP ไตรมาส 3 ปรับขึ้นเป็น 4.3% (จาก 3.4%) เศรษฐกิจแรง เงินเฟ้อดื้อ",
+        "เฟดเข้าช่วงงดให้ความเห็น 28 พ.ย.–10 ธ.ค. ตลาด (CME ผ่านข่าว ไม่ใช่แหล่งทางการ) ให้โอกาสขึ้น 0.25% เป็น 4.00–4.25% วันที่ 9 ธ.ค. ~99% และขึ้นอีกภายใน ม.ค. ~60% ยีลด์ 10 ปีราว 4.91% (24 พ.ย. จากข่าว ดึง treasury.gov ไม่ได้)",
+        "OPEC+ ประชุม 29 พ.ย. เลื่อนตัดสินโควตาปี 2027 คงโควตาไตรมาส 1 Brent ปิด 27 พ.ย. $95.44 (+3.1% ในสัปดาห์) พลังงานแพงยังหนุนเงินเฟ้อ",
+        "ปฏิทิน (bls.gov): JOLTS 1 ธ.ค. การจ้างงาน พ.ย. ศุกร์ 4 ธ.ค. เฟด 8–9 ธ.ค. CPI 10 ธ.ค.",
+        "ความหมายต่อเรา: L009 TSM+VST พึ่งงบลงทุน AI รวม 35.2% อย่าเพิ่มน้ำหนัก AI L008 กลุ่มที่ไม่ผูกกับ AI (สุขภาพ สินค้าจำเป็น) ได้เปรียบในโลกดอกเบี้ยสูง เงินสดแนะนำราว 30% แบบค่อยเป็นค่อยไป ไม่ใช่เหตุให้รีบซื้อตัวที่ยังไม่ผ่านกฎ"
+      ],
+      "sources": [
+        {
+          "title": "BEA: Personal Income and Outlays, October 2026",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+        },
+        {
+          "title": "BEA: GDP (Second Estimate), 3rd Quarter 2026",
+          "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+        },
+        {
+          "title": "BLS: December 2026 release schedule",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        },
+        {
+          "title": "StockTitan: Stock Market Today, Nov 27, 2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
+        },
+        {
+          "title": "N Globe News: S&P 500 caps best week since April 2025",
+          "url": "https://nglobenews.com/en/article/us-stocks-black-friday-close-best-week-2026-11-27"
+        },
+        {
+          "title": "Investing.com: Fed's December Rate Hike Is Priced In",
+          "url": "https://investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+        },
+        {
+          "title": "The National: US Fed enters quiet period (29 Nov 2026)",
+          "url": "https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/"
+        },
+        {
+          "title": "FinScans: Brent slips to $95.44 as OPEC+ defers output decisions",
+          "url": "https://finscans.com/news/2026/11/30/brent-crude-slips-to-usd9544-as-opec-defers-output"
+        }
+      ]
+    },
+    {
+      "agent": "scout",
+      "title": "ไอเดียใหม่ 2 ตัว (DUOL, HQY) แต่ยังไม่มีตัวที่ผ่านกฎ สินค้าจำเป็นที่ดูไม่ผ่าน",
+      "points": [
+        "DUOL: ผู้ใช้รายวันไตรมาส 3 64.9 ล้านคน +29% (เร่งจาก +21% และ +23%) เงินสดสุทธิ ~$27 ต่อหุ้น ราคาปิด 27 พ.ย. $155.34 แต่เป้าเฉลี่ย $153.93 ต่ำกว่าราคา และ Lynch ratio ~0.85 (P/E 19.9 การเติบโต ~17%) ยังไม่ผ่าน",
+        "HQY: บัญชีออมเพื่อสุขภาพ (HSA) 10.7 ล้านบัญชี (+8%) สินทรัพย์ HSA $37.9B (+14%) ธุรกิจน่าเบื่อที่คนไม่สนใจ แต่ Lynch ratio ~0.8 D/E 0.49 เฉียดเกณฑ์ และหาราคาปิด 27 พ.ย. ไม่ได้ (ข้อมูลค้างปลาย ต.ค.)",
+        "L012: ตรวจกับประกาศบริษัทแล้ว HQY ประกาศงบไตรมาส 3 วันที่ 1 ธ.ค. 2026 หลังตลาดปิด (stockanalysis เขียน 2 ธ.ค. ผิด)",
+        "ตัดออก: SFM ยอดขายสาขาเดิมไตรมาส 3 −0.9% VITL ลดเป้าครั้งที่ 3 DOCS รายได้โตแค่ 4% CASY Lynch ratio ~0.33 และ D/E 0.71",
+        "L008: หาตัวที่ได้ประโยชน์จากดอกเบี้ยสูงและยังไม่ถูกไล่ราคา HQY ได้ดอกเบี้ยจากเงินฝาก HSA แต่ต้องรองบก่อน (L003)"
+      ],
+      "sources": [
+        {
+          "title": "Fool: Why Duolingo stock skyrocketed (4 Nov 2026)",
+          "url": "https://fool.com/investing/2026/11/04/why-duolingo-stock-skyrocketed-today"
+        },
+        {
+          "title": "StockAnalysis: DUOL price history",
+          "url": "https://stockanalysis.com/stocks/duol/history/"
+        },
+        {
+          "title": "StockAnalysis: DUOL forecast",
+          "url": "https://stockanalysis.com/stocks/duol/forecast/"
+        },
+        {
+          "title": "StockAnalysis: DUOL statistics",
+          "url": "https://stockanalysis.com/stocks/duol/statistics/"
+        },
+        {
+          "title": "HealthEquity Q2 FY27 earnings release (SEC 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001428336/000142833626000040/hqyearningsrelease-fy27q2.htm"
+        },
+        {
+          "title": "HealthEquity schedules Q3 earnings release date",
+          "url": "https://finviz.com/news/414766/healthequity-schedules-third-quarter-earnings-release-date"
+        },
+        {
+          "title": "Sprouts Q3 2026: comps −0.9%",
+          "url": "https://theshelbyreport.com/2026/10/29/sprouts-comps-dip-0-9-in-q3-as-grocer-opens-record-15-stores/"
+        }
+      ]
+    },
+    {
+      "agent": "lens",
+      "title": "การบ้านสัปดาห์นี้: เป้า UNH ลดเป็น $473.69 ส่วนอื่นไม่เปลี่ยน ข้อมูลหลายแหล่งดึงไม่ได้",
+      "points": [
+        "UNH: ยังไม่ออกไกด์ปี 2027 (บอกว่าก่อนสิ้นปี) เป้าเฉลี่ยลดเป็น $473.69 (MarketScreener 28 พ.ย. 27 คน ช่วง $354–531) ต่ำกว่า $476.16 จึงใช้แทน EPS ปี 2027 ใช้ตัวต่ำกว่า $23.33 × ค่ากลาง P/E 10 ปี 21.78 = $508.13 ร่าง CRUSH ยังเป็นร่าง รับฟังถึง 19 ม.ค. 2027",
+        "TSM: ยอดขาย ต.ค. NT$586.89B +59.7% ม.ค.–ต.ค. +43.3% (รายงานบริษัท) ไม่พบเป้าเฉลี่ยใหม่ที่ต่ำกว่า $532 คงเป้า",
+        "TOST: เป้าเฉลี่ยไม่ขยับขึ้น (MarketScreener $38.96 20 พ.ย. สูงกว่า MarketBeat $38.46) คงเป้า $38.46 ที่ $34.67 เหลือ upside ~11% ถือได้ ไม่ควรเติม",
+        "VST: ไม่มีการเปลี่ยนไกด์ สัปดาห์นี้ EBITDA ปี 2027 $7.7–8.5B hedge แล้ว ~98% ลดคาดการณ์โหลด ERCOT เหลือ 4–6% วันที่รายงาน ERCOT/PUCT ยังยืนยันกับประกาศล่าสุดไม่ได้ (L012)",
+        "CI: P/E 11.95 ต่ำกว่าค่ากลาง 15.6 ผ่าน บริษัทบอก EPS ปี 2027 โตอย่างน้อย 10% (~$33) ไกด์เต็มออกพร้อมงบไตรมาส 4 ADMA: สินค้าคงคลัง $266.1M (+29% จากสิ้นปี 2025) ขณะรายได้ทั้งปีถึงไตรมาส 3 +2% ยังเป็นธงแดง DG งบ 3 ธ.ค. (ยืนยันจากประกาศบริษัท)",
+        "ข้อจำกัด: หน้า forecast ของ stockanalysis และ GuruFocus/MarketBeat ดึงไม่ได้ จึงไม่มี P/E ใหม่ของ UTHR NBIX PEP PG ตัวเลขที่ไม่ได้ยืนยันใหม่ไม่ใช้ตัดสินซื้อ"
+      ],
+      "sources": [
+        {
+          "title": "MarketScreener: UNH consensus (28 Nov 2026)",
+          "url": "https://au.marketscreener.com/quote/stock/UNITEDHEALTH-GROUP-INC-14750/consensus/"
+        },
+        {
+          "title": "AHA: CMS issues proposed rule on CRUSH (17 Nov 2026)",
+          "url": "https://www.aha.org/news/headline/2026-11-17-cms-issues-proposed-rule-crush-initiative-addressing-fraud"
+        },
+        {
+          "title": "Stocktwits: UNH CFO on 2027",
+          "url": "https://stocktwits.com/news-articles/Markets/Equity/unh-stock-outpaces-sp500-2026-best-year-pandemic-cfo-wall-street-missing-2027-upside/cZxfXx1RBpJ"
+        },
+        {
+          "title": "TSMC October 2026 Revenue Report",
+          "url": "https://pr.tsmc.com/english/news/3349"
+        },
+        {
+          "title": "MarketScreener: TOST consensus",
+          "url": "https://ca.marketscreener.com/quote/stock/TOAST-INC-127218834/consensus/"
+        },
+        {
+          "title": "Finviz: Vistra Q3 2026 and 2027 guidance",
+          "url": "https://finviz.com/news/418966/vistra-beats-on-a-record-ebitda-quarter-and-sets-2027-guidance-but-texas-policy-risk-now-drives-the-stock"
+        },
+        {
+          "title": "Cigna Q3 2026 call transcript",
+          "url": "https://www.webull.com/news/15871682884035584"
+        },
+        {
+          "title": "ADMA Q3 2026 results (SEC 8-K Ex.99.1)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001368514/000114036126041959/ef20084542_ex99-1.htm"
+        },
+        {
+          "title": "Dollar General announces Q3 2026 earnings call (3 Dec)",
+          "url": "https://finviz.com/news/416749/dollar-general-corporation-announces-webcast-of-its-third-quarter-2026-earnings-conference-call"
+        }
+      ]
+    },
+    {
+      "agent": "tempo",
+      "title": "กราฟ: ตลาดเด้งแต่ TSM VST UNH ยังใต้เส้นเฉลี่ย ไม่มีตัวไหนที่ถึงจังหวะซื้อ",
+      "points": [
+        "TSM ปิด $353.34 (ตรงกับระบบ) ใต้เส้น 50 วัน ~$416.7 ที่ยังชี้ลง ต่ำสุด 50 วัน $318.71 (20 พ.ย.) แนวต้าน $363.6 และ $396–413 stage 3 ไม่มี MACD ตัดลงหลังวิ่งแรง (ลงมาตั้งแต่ ต.ค.) ไม่เติม",
+        "VST stage 4 ใต้เส้น 30 สัปดาห์ 15.8% ต่ำสุด 50 วันที่เห็น $112.89 (5 พ.ย.) ห้ามเติม ถ้าปิดต่ำกว่าจุดทบทวน $110.63 ต้องทบทวนเรื่อง (ตามกติกา ไม่ใช่ขายอัตโนมัติ)",
+        "UNH stage 3 ต่ำสุด 50 วัน $330.48 (19 พ.ย.) เส้น 50 วัน ~$388.7 (ถึง 20 พ.ย.) TOST stage 2 เหนือเส้น 30 สัปดาห์ 14.6% ยืดตัว ไม่เติมจนกว่าจะย่อ",
+        "CI stage 3 ถ้าจะซื้อรอยืนเหนือ ~$280 หรือย่อใกล้ $265–268 PEP stage 1 ใกล้แนวต้าน $145.5 อย่าไล่ (L006) DG งบ 3 ธ.ค. 9:00 ET ก่อนตลาดเปิด (ยืนยันจากประกาศบริษัท) รอดูราคาปิดหลังงบ (L003)",
+        "ข้อจำกัด: หน้าประวัติราคาของ stockanalysis ค้างหลายตัว (UNH ถึง 20 พ.ย. VST/PEP 13 พ.ย. CI 27 ต.ค.) จึงใช้ราคาปิดและ stage จาก state.json ของระบบ"
+      ],
+      "sources": [
+        {
+          "title": "StockAnalysis: TSM price history (to 27 Nov)",
+          "url": "https://stockanalysis.com/stocks/tsm/history/"
+        },
+        {
+          "title": "StockAnalysis: UNH price history",
+          "url": "https://stockanalysis.com/stocks/unh/history/"
+        },
+        {
+          "title": "Dollar General announces Q3 2026 earnings call (3 Dec)",
+          "url": "https://finviz.com/news/416749/dollar-general-corporation-announces-webcast-of-its-third-quarter-2026-earnings-conference-call"
+        }
+      ]
+    },
+    {
+      "agent": "story",
+      "title": "เรื่องราวทั้ง 4 ตัวยังไม่พัง ไม่มี sellIf เกิดสัปดาห์นี้",
+      "points": [
+        "TSM: ยอดขาย ต.ค. +59.7% ไม่ลดเป้า ไม่มีข่าวใหม่ของบริษัท ความเสี่ยงที่ยังเปิดคือผลตรวจบัญชีของ Nvidia (ลูกค้า ~22%) และกฎส่งออก BIS",
+        "UNH: เรื่องอ่อนลงแต่ไม่พัง ร่าง CRUSH ยังเป็นร่าง ไม่ลดไกด์ ไม่ลดเครดิต นักวิเคราะห์ลดเป้าเฉลี่ยเล็กน้อย ($476→$474) วันชี้ขาดคือไกด์ปี 2027 ก่อนสิ้นปี",
+        "VST: ไม่มีข่าวบริษัท ไม่ลดไกด์ ความเสี่ยงคือการเมืองเท็กซัสและ 'กำไรใกล้ยอดวัฏจักร' (คาดการณ์โหลด ERCOT ลดเหลือ 4–6%) วันรายงาน ERCOT/PUCT ยังยืนยันไม่ได้ จึงไม่อ้างเป็นวันชี้ขาด (L012)",
+        "TOST: ไม่พบข่าวลบ คดี FTC ยังไม่มีคำสั่ง ราคาวิ่งเข้าใกล้เป้า (คุ้มเสี่ยง 1:0.6) ไม่ใช่เหตุให้ขาย แต่บอกว่าไม่มีที่ให้เติม",
+        "ไม่มีการเสนอซื้อสัปดาห์นี้ จึงไม่มี bear case ที่ต้องตอบ ค้าน DUOL: เป้าเฉลี่ยต่ำกว่าราคา และโตของรายได้ (+14%) ช้ากว่าผู้ใช้ (+29%) แปลว่าผู้ใช้ใหม่จ่ายเงินน้อยลง"
+      ],
+      "sources": [
+        {
+          "title": "TSMC October 2026 Revenue Report",
+          "url": "https://pr.tsmc.com/english/news/3349"
+        },
+        {
+          "title": "AHA: CMS issues proposed rule on CRUSH (17 Nov 2026)",
+          "url": "https://www.aha.org/news/headline/2026-11-17-cms-issues-proposed-rule-crush-initiative-addressing-fraud"
+        },
+        {
+          "title": "MarketScreener: UNH consensus (28 Nov 2026)",
+          "url": "https://au.marketscreener.com/quote/stock/UNITEDHEALTH-GROUP-INC-14750/consensus/"
+        },
+        {
+          "title": "Finviz: Vistra Q3 2026 and 2027 guidance",
+          "url": "https://finviz.com/news/418966/vistra-beats-on-a-record-ebitda-quarter-and-sets-2027-guidance-but-texas-policy-risk-now-drives-the-stock"
+        },
+        {
+          "title": "MarketScreener: TOST consensus",
+          "url": "https://ca.marketscreener.com/quote/stock/TOAST-INC-127218834/consensus/"
+        },
+        {
+          "title": "Fool: Why Duolingo stock skyrocketed (4 Nov 2026)",
+          "url": "https://fool.com/investing/2026/11/04/why-duolingo-stock-skyrocketed-today"
+        }
+      ]
+    },
+    {
+      "agent": "guard",
+      "title": "ไม่มีคำสั่ง พอร์ตอยู่ในกติกาทุกข้อ",
+      "points": [
+        "ถือ 4 ตัว (ไม่เกิน 5) ตัวใหญ่สุด TOST 19.5% (ไม่เกิน 25%) เทค (TOST+TSM) 37.5% (ไม่เกิน 40%) พลังงาน 17.2% สุขภาพ 8.4%",
+        "หุ้นโตเร็ว (TOST+TSM) 37.5% ของทั้งพอร์ต (ไม่เกิน 70%) เงินสด 36.9% (ไม่เกิน 50%) หุ้นที่พึ่งงบลงทุน AI (TSM+VST) 35.2% ตาม L009 ไม่อนุญาตให้เติมสองตัวนี้",
+        "กฎ L003/L012: DG (งบ 3 ธ.ค.) HQY (งบ 1 ธ.ค.) มีข่าวใหญ่รออยู่ ห้ามตั้งซื้อก่อนงบ",
+        "ตรวจตัวเลข: ราคาหุ้นที่ถือตรงกับ state.json ทุกตัว เป้า UNH $473.69 ต่ำกว่าค่าเดิม ใช้ตัวต่ำกว่าถูกต้อง CI ผ่านคุ้มเสี่ยง 1:2.6 แต่อันดับเครดิตและหนี้สุทธิ/EBITDA ยืนยันใหม่สัปดาห์นี้ไม่ได้ และอยู่ stage 3 โดยไม่มีหลักฐานว่าเรื่องเร่งขึ้น จึงไม่อนุมัติถ้าจะเสนอ",
+        "priceChecks มีแค่ ADMA 16 พ.ย. (เก่า) ไม่มีคำสั่งค้าง ไม่มีคำสั่งช้า"
+      ],
+      "sources": [
+        {
+          "title": "MarketScreener: UNH consensus (28 Nov 2026)",
+          "url": "https://au.marketscreener.com/quote/stock/UNITEDHEALTH-GROUP-INC-14750/consensus/"
+        },
+        {
+          "title": "Dollar General announces Q3 2026 earnings call (3 Dec)",
+          "url": "https://finviz.com/news/416749/dollar-general-corporation-announces-webcast-of-its-third-quarter-2026-earnings-conference-call"
+        },
+        {
+          "title": "HealthEquity schedules Q3 earnings release date",
+          "url": "https://finviz.com/news/414766/healthequity-schedules-third-quarter-earnings-release-date"
+        }
+      ]
+    },
+    {
+      "agent": "captain",
+      "title": "ถือทั้ง 4 ตัว ไม่มีคำสั่ง รองบ DG/HQY ไกด์ UNH และเฟด 9 ธ.ค.",
+      "points": [
+        "คุ้มเสี่ยงที่ราคาปิด 27 พ.ย.: TSM 1:2.7 UNH 1:2.7 (เป้าใหม่ $473.69) VST 1:4.9 (ห่างจุดทบทวน 9.8%) TOST 1:0.6 (วิ่งเข้าหาเป้า ไม่ใช่เหตุให้ลด)",
+        "ไม่ซื้อใหม่: CI ผ่านตัวเลขแต่ stage 3 และรอไกด์ปี 2027 DUOL เป้าเฉลี่ยต่ำกว่าราคาและ Lynch ratio 0.85 PEP/PG ราคาเหนือเป้า DG/HQY มีงบในสัปดาห์นี้ ADMA ยังมีธงแดงสินค้าคงคลัง",
+        "เงินสด 36.9% สูงกว่า 30% เพราะไม่มีตัวที่ผ่านทั้งกฎและจังหวะ Atlas แนะนำ ~30% แต่เงินสดดีกว่าหุ้นที่ไม่ผ่าน",
+        "แก้คำแนะนำของ Tempo เรื่อง VST: หลุด $112.89 ไม่ใช่สัญญาณออก ตามกติกาจุดทบทวน $110.63 คือการทบทวนเรื่อง",
+        "ไม่มีคำสั่งจึงไม่มี bear case ที่ต้องตอบสัปดาห์นี้"
+      ],
+      "sources": [
+        {
+          "title": "MarketScreener: UNH consensus (28 Nov 2026)",
+          "url": "https://au.marketscreener.com/quote/stock/UNITEDHEALTH-GROUP-INC-14750/consensus/"
+        },
+        {
+          "title": "TSMC October 2026 Revenue Report",
+          "url": "https://pr.tsmc.com/english/news/3349"
+        },
+        {
+          "title": "Finviz: Vistra Q3 2026 and 2027 guidance",
+          "url": "https://finviz.com/news/418966/vistra-beats-on-a-record-ebitda-quarter-and-sets-2027-guidance-but-texas-policy-risk-now-drives-the-stock"
+        },
+        {
+          "title": "Dollar General announces Q3 2026 earnings call (3 Dec)",
+          "url": "https://finviz.com/news/416749/dollar-general-corporation-announces-webcast-of-its-third-quarter-2026-earnings-conference-call"
+        },
+        {
+          "title": "HealthEquity schedules Q3 earnings release date",
+          "url": "https://finviz.com/news/414766/healthequity-schedules-third-quarter-earnings-release-date"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "ticker": "TSM",
+      "action": "hold",
+      "category": "fast-grower",
+      "theme": "tech",
+      "stage": 3,
+      "about": "โรงงานรับจ้างผลิตชิปที่ใหญ่ที่สุดในโลก ผลิตชิป AI ให้ Nvidia, Apple และ AMD",
+      "why": "ถือ ไม่เติม เรื่องไม่เปลี่ยน: ยอดขาย ต.ค. +59.7% ม.ค.–ต.ค. +43.3% ไม่ลดเป้า ไม่มี sellIf เกิด ราคาเด้งจาก $318.71 เป็น $353.34 แต่ยังใต้เส้น 50 วันที่ชี้ลง (stage 3) ไม่เติมเพราะ L009 (TSM+VST พึ่งงบลงทุน AI 35.2%)",
+      "story": "ผู้ผลิตชิปขั้นสูงเกือบรายเดียวของโลก ยอดขาย ต.ค. 2026 โต 59.7% เงินสดสุทธิสูง EPS ปี 2027 คาด $23.51 สิ่งที่ต้องเกิดคือการลงทุน AI ทั่วโลกยังโต สิ่งที่อาจผิดคือลูกค้ารายใหญ่ (Nvidia ~22%) สะดุด หรือกฎส่งออกกว้างขึ้น",
+      "sellIf": "ลดเป้ารายได้ อัตรากำไรขั้นต้นต่ำกว่า 60% ยอดขายรายเดือนโตต่ำกว่า 15% ติดกัน 3 เดือน Lynch ratio ต่ำกว่า ~0.7 โดยการเติบโตไม่เร่งขึ้น ลูกค้ารายใหญ่ลดคำสั่งซื้อจนบริษัทลดคาดการณ์ (เช่น ผลการสอบบัญชี Nvidia) หรือมีเหตุทางทหารในช่องแคบไต้หวัน",
+      "priceUsd": 353.34,
+      "targetUsd": 532.0,
+      "stopUsd": 286.84,
+      "targetWhy": "คงเป้า $532 (เป้าเฉลี่ยต่ำสุดที่แสดงได้ ต่ำกว่ามูลค่า Lynch EPS ปี 2027 $23.51 × 25 = $587.75) ยอดขายยังโตตามคาด ไม่มีเป้าเฉลี่ยใหม่ที่ต่ำกว่า",
+      "stopWhy": "คงจุดทบทวน $286.84 (คิดใหม่เมื่อทำจุดต่ำ 50 วัน $318.71 วันที่ 20 พ.ย.) ไม่มีจุดต่ำใหม่ ห่างราคา 18.8% คุ้มเสี่ยง (532 − 353.34) ÷ (353.34 − 286.84) = 1:2.7",
+      "lessons": [
+        "L007",
+        "L009"
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "action": "hold",
+      "category": "stalwart",
+      "theme": "health",
+      "stage": 3,
+      "about": "บริษัทประกันสุขภาพและบริการสุขภาพที่ใหญ่ที่สุดในสหรัฐฯ",
+      "why": "ถือ ไม่เติม ราคาฟื้นจาก $339.85 เป็น $351.41 เหนือจุดทบทวน 14.9% ไม่มี sellIf เกิด: ร่าง CRUSH ยังเป็นร่าง ไม่ลดไกด์ ไม่ลดเครดิต ลดเป้าเป็น $473.69 ตามเป้าเฉลี่ยใหม่ที่ต่ำกว่า ไม่เติมจนกว่าไกด์ปี 2027 ออก (L011) stage 3",
+      "story": "คนอเมริกันหลายสิบล้านคนใช้ประกันและบริการของ UnitedHealth จ่ายค่าประกันทุกเดือนไม่ว่าเศรษฐกิจจะเป็นอย่างไร ปี 2025 ต้นทุนค่ารักษาพุ่งจนกำไรร่วง ตอนนี้กำลังฟื้น ไกด์ปีนี้ ≥$20.50 นักวิเคราะห์คาดปี 2027 ~$23.33 ปันผลราว 2.7% สิ่งที่ต้องเกิดคือต้นทุนคุมได้ และกฎ CRUSH ไม่ทำให้ต้องคืนเงินย้อนหลังก้อนใหญ่",
+      "sellIf": "ลดไกด์กำไรปีนี้หรือไกด์ปี 2027 ต่ำกว่าปี 2026 MCR กลับขึ้นเกิน ~90% อันดับเครดิตถูกลดต่ำกว่า A- หรือหนี้สุทธิ/EBITDA เกิน 2.5 เท่า กฎ CRUSH ออกเป็นกฎจริงพร้อมการเรียกเงินคืนย้อนหลังที่บริษัทประเมินว่ามีนัยสำคัญ หรือกำไร 30–50% โดยไม่มีอะไรใหม่หนุน (กฎหุ้นแข็งแกร่ง)",
+      "priceUsd": 351.41,
+      "targetUsd": 473.69,
+      "stopUsd": 305.87,
+      "targetWhy": "ลดเป้าจาก $476.16 เป็น $473.69: เป้าเฉลี่ยต่ำสุดที่แสดงได้ (MarketScreener 28 พ.ย. 27 คน) ต่ำกว่ามูลค่า Lynch แบบหุ้นแข็งแกร่ง EPS ปี 2027 ตัวต่ำกว่า $23.33 × ค่ากลาง P/E 10 ปี 21.78 = $508.13",
+      "stopWhy": "คงจุดทบทวน $305.87 (คิดใหม่เมื่อทำจุดต่ำ 50 วัน $330.48 วันที่ 19 พ.ย.) ไม่มีจุดต่ำใหม่ ห่างราคา 13.0% คุ้มเสี่ยง (473.69 − 351.41) ÷ (351.41 − 305.87) = 1:2.7",
+      "lessons": [
+        "L005",
+        "L011"
+      ]
+    },
+    {
+      "ticker": "VST",
+      "action": "hold",
+      "category": "cyclical",
+      "theme": "energy",
+      "stage": 4,
+      "about": "ผู้ผลิตไฟฟ้ารายใหญ่ในสหรัฐฯ จากก๊าซและนิวเคลียร์ ขายไฟให้ทั้งบ้านเรือนและศูนย์ข้อมูล",
+      "why": "ถือ ห้ามเติม (stage 4 และ L009) ทบทวนเรื่องแล้ว ยังไม่พัง ราคาขึ้นจาก $115.25 เป็น $122.65 ตามตลาด ห่างจุดทบทวน 9.8% ไม่มีข่าวบริษัท ไม่ลดไกด์",
+      "story": "ความต้องการไฟจากศูนย์ข้อมูลทำให้ขายไฟได้ราคาดี มีสัญญาไฟนิวเคลียร์ระยะยาวกับ AWS และ Meta และซื้อหุ้นคืน หุ้นวัฏจักรที่กำไรตามราคาไฟ ไกด์ EBITDA ปี 2026 $7.1–7.5B ปี 2027 $7.7–8.5B (hedge แล้ว ~98%) จุดอ่อนคือหนี้หลังซื้อ Cogentrix การเมืองเท็กซัส และ EPS ปี 2027 ที่โตช้า",
+      "sellIf": "หนี้สุทธิต่อ EBITDA เกิน 4 เท่า ลดเป้า EBITDA ผู้บริหารระดับสูงขายหุ้นนอกแผนล่วงหน้า กำไรดูใกล้จุดสูงสุดของวัฏจักร (ไกด์ปีหน้าลด ราคาไฟล่วงหน้าลง) หรือเท็กซัสออกกฎหมายหรือระเบียบจริงที่หยุดหรือลงโทษการขายไฟให้ศูนย์ข้อมูลใหม่",
+      "priceUsd": 122.65,
+      "targetUsd": 181.4,
+      "stopUsd": 110.63,
+      "targetWhy": "คงเป้า $181.40: EPS ปี 2027 ที่คาด $9.36 × P/E 19.38 เดิม ต่ำกว่าเป้าเฉลี่ยต่ำสุดที่แสดงได้ $200 (TIKR) ไม่มีการเปลี่ยนไกด์",
+      "stopWhy": "คงจุดทบทวน $110.63 (ต่ำสุด 50 วัน $112.89 วันที่ 5 พ.ย. − 2%) ไม่มีจุดต่ำใหม่ ห่างราคา 9.8% คุ้มเสี่ยง (181.40 − 122.65) ÷ (122.65 − 110.63) = 1:4.9 ไม่ใช้เป็นเหตุให้เติม",
+      "review": "ทบทวนเพราะอยู่ stage 4 (ใต้เส้น 30 สัปดาห์ 15.8% เส้นชี้ลง −3.15% ใน 4 สัปดาห์ RS −20.5): ไม่มีข่าวบริษัทใหม่ ไม่ลดไกด์ EBITDA (ไกด์ปี 2027 $7.7–8.5B จากงบ 9 พ.ย.) hedge ~98% ลดคาดการณ์โหลด ERCOT เหลือ 4–6% ซึ่งรู้ตั้งแต่งบ ยังไม่มีกฎหมายหรือระเบียบเท็กซัส ราคาขึ้นพร้อมตลาดสัปดาห์นี้ วันรายงาน ERCOT/PUCT ที่เคยอ้าง (~10 และ ~17 ธ.ค.) ยังยืนยันกับประกาศล่าสุดไม่ได้ (L012) จึงไม่ใช้เป็นวันชี้ขาด sellIf ยังไม่เกิด สรุป: ถือ ไม่เติม Weinstein จะขายใน stage 4 แต่ทีมใช้แนวขายของ Lynch ตามที่เจ้าของเลือก",
+      "lessons": [
+        "L007",
+        "L009",
+        "L012"
+      ]
+    },
+    {
+      "ticker": "TOST",
+      "action": "hold",
+      "category": "fast-grower",
+      "theme": "tech",
+      "stage": 2,
+      "about": "ระบบขายหน้าร้าน (POS) และระบบรับชำระเงินสำหรับร้านอาหาร ใช้รับออร์เดอร์ เก็บเงิน และจัดการพนักงาน",
+      "why": "ถือ ไม่เติม เรื่องไม่เปลี่ยน ไม่มีข่าวลบ ราคาขึ้นเป็น $34.67 (+16% จากทุน) stage 2 คุ้มเสี่ยงเหลือ 1:0.6 เพราะราคาวิ่งเข้าหาเป้า ซึ่งไม่ใช่เหตุให้ลดตามกติกา แต่ไม่มีที่ให้เติม เป้าเฉลี่ยยังไม่ขยับขึ้น จะขยับเป้าเมื่องบไตรมาสหน้ายืนยันการเติบโต",
+      "story": "ร้านอาหารใหม่เข้ามาใช้ราว 8,500 ร้านในไตรมาส 3 (รวม ~189,000 ร้าน +21%) ARR $2.5B (+24%) จ่ายค่าบริการรายเดือนและค่ารับชำระเงิน ไม่มีหนี้ ซื้อหุ้นคืน EPS ปี 2027 คาด $1.76 (~+26%) สิ่งที่ต้องเกิดคือเพิ่มร้านได้ปีละราว 20% และขยายกำไร",
+      "sellIf": "ร้านใหม่สุทธิต่ำกว่า 6,000 ร้านต่อไตรมาสติดกัน 2 ไตรมาส ARR โตต่ำกว่า 15% การเติบโตกำไรชะลอจน Lynch ratio (ที่ P/E ล่วงหน้า) ต่ำกว่า ~0.7 หรือคดี FTC บังคับให้เปลี่ยนสัญญาจนร้านย้ายออกจำนวนมาก",
+      "priceUsd": 34.67,
+      "targetUsd": 38.46,
+      "stopUsd": 28.2,
+      "targetWhy": "คงเป้า $38.46 (เป้าเฉลี่ย MarketBeat 12 พ.ย. ต่ำกว่า MarketScreener $38.96 วันที่ 20 พ.ย.) ต่ำกว่ามูลค่า Lynch EPS ปี 2027 $1.76 × 25 = $44 ยังไม่มีงบใหม่จึงไม่ขยับ",
+      "stopWhy": "คงจุดทบทวน $28.20 (ใต้ราคาปิดต่ำสุดรอบ 50 วัน $28.99) ห่างราคา 18.7% คุ้มเสี่ยง (38.46 − 34.67) ÷ (34.67 − 28.20) = 1:0.6 ต่ำเพราะราคาวิ่งเข้าหาเป้า ไม่ใช่เหตุให้ลด",
+      "review": "คุ้มเสี่ยงต่ำกว่า 1:2 เพราะราคาขึ้น ไม่ใช่เพราะเรื่องอ่อน: ไม่มีข่าวลบ คดี FTC ยังไม่มีคำสั่ง ร้านใหม่และ ARR ยังผ่าน sellIf Lynch ratio ที่ EPS ปี 2027 ยังเกิน 0.7 ถือต่อตามหลักหุ้นโตเร็ว ไม่เติม",
+      "lessons": [
+        "L005",
+        "L006"
+      ]
+    },
+    {
+      "ticker": "CI",
+      "action": "watch",
+      "category": "stalwart",
+      "theme": "health",
+      "stage": 3,
+      "about": "ทำประกันสุขภาพให้พนักงานของนายจ้างและบริหารสิทธิ์ยา (Express Scripts/Evernorth) ให้คนอเมริกันหลายสิบล้านคน",
+      "why": "ไม่ซื้อ: ตัวเลขผ่าน (P/E 11.95 ต่ำกว่าค่ากลาง 10 ปี 15.6 คุ้มเสี่ยง 1:2.6) แต่ stage 3 โดยไม่มีหลักฐานว่าเรื่องเร่งขึ้น ไกด์ปี 2027 เต็มออกพร้อมงบไตรมาส 4 และอันดับเครดิต/หนี้สุทธิ ต่อ EBITDA ยืนยันใหม่สัปดาห์นี้ไม่ได้ ราคาที่คุ้ม 1:2 = (342.29 + 2 × 244.91) ÷ 3 ≈ $277.37 ผ่านอยู่แล้ว สิ่งที่รอคือ stage 2 (ยืนเหนือ ~$280) หรือไกด์",
+      "priceUsd": 272.12,
+      "targetUsd": 342.29,
+      "stopUsd": 244.91,
+      "targetWhy": "เป้าเฉลี่ย $342.29 (stockanalysis 24 คน ประชุม 23 พ.ย. ยืนยันใหม่ไม่ได้) ต่ำกว่ามูลค่า Lynch EPS ปี 2027 ~$33 × ค่ากลาง P/E 15.6 = $514.8",
+      "stopWhy": "ราคา −10% = $244.91 (หาต่ำสุด 50 วันใหม่ไม่ได้เพราะหน้าประวัติราคาค้าง)",
+      "lessons": [
+        "L008",
+        "L010",
+        "L011"
+      ]
+    },
+    {
+      "ticker": "DUOL",
+      "action": "watch",
+      "category": "fast-grower",
+      "theme": "tech",
+      "about": "แอปเรียนภาษาที่คนใช้งานทุกวันทั่วโลก รายได้มาจากสมาชิกแบบเสียเงิน",
+      "why": "ไอเดียใหม่ของ Scout ผู้ใช้รายวัน +29% เงินสดสุทธิ แต่ไม่ผ่านกฎหุ้นโตเร็ว: Lynch ratio = 17 ÷ 19.9 ≈ 0.85 (ต่ำกว่า 1) และเป้าต่ำกว่าราคา ราคาที่คุ้ม 1:2 = (132.77 + 2 × 125.44) ÷ 3 ≈ $127.88",
+      "priceUsd": 155.34,
+      "targetUsd": 132.77,
+      "stopUsd": 125.44,
+      "targetWhy": "ตัวที่ต่ำกว่าระหว่างเป้าเฉลี่ย $153.93 (stockanalysis) กับมูลค่า Lynch EPS ปี 2027 $7.81 × การเติบโต 17 = $132.77",
+      "stopWhy": "ราคาปิดต่ำสุด 50 วัน $128 − 2% = $125.44 ต่ำกว่าราคา −10% ($139.81) และไม่เกิน 20%",
+      "lessons": [
+        "L005",
+        "L010"
+      ]
+    },
+    {
+      "ticker": "HQY",
+      "action": "watch",
+      "category": "stalwart",
+      "theme": "health",
+      "about": "ผู้ดูแลบัญชีออมเพื่อสุขภาพ (HSA) ให้พนักงานบริษัทในสหรัฐฯ มีรายได้จากค่าธรรมเนียมและดอกเบี้ยของเงินฝาก",
+      "why": "ไอเดียใหม่ของ Scout ธุรกิจน่าเบื่อที่ได้ประโยชน์จากดอกเบี้ยสูง (L008) แต่ประกาศงบไตรมาส 3 วันที่ 1 ธ.ค. หลังตลาดปิด (ยืนยันจากประกาศบริษัท L012) และยังไม่มีราคาปิดล่าสุด ไม่มีค่ากลาง P/E 10 ปี จึงยังไม่ตั้งระดับ รอผลงบ (L003)",
+      "lessons": [
+        "L003",
+        "L008",
+        "L012"
+      ]
+    },
+    {
+      "ticker": "DG",
+      "action": "watch",
+      "category": "turnaround",
+      "theme": "staples",
+      "about": "ร้านของใช้ราคาถูกในชุมชนชนบทของสหรัฐ ขายอาหาร ของใช้ในบ้าน และของจำเป็นในราคาไม่กี่ดอลลาร์",
+      "why": "รองบไตรมาส 3 วันพฤหัส 3 ธ.ค. 9:00 ET (ยืนยันจากประกาศบริษัท L012) stage 2 ปิด $138.84 ห้ามซื้อก่อนงบ (L003) และต้องตัดเงินคืนภาษีนำเข้าออกจากกำไรก่อนคิด (L001)",
+      "lessons": [
+        "L001",
+        "L003",
+        "L012"
+      ]
+    },
+    {
+      "ticker": "PEP",
+      "action": "watch",
+      "category": "stalwart",
+      "theme": "staples",
+      "about": "ผู้ผลิตเครื่องดื่ม (เป๊ปซี่) และขนมขบเคี้ยว (เลย์) รายใหญ่ของโลก",
+      "why": "ไม่ซื้อ: stage 1 ปิด $144.60 ใกล้แนวต้าน $145.5 (L006) เป้าเฉลี่ยที่เห็นล่าสุด ($141.14 ประชุม 23 พ.ย.) ต่ำกว่าราคา ยืนยันตัวเลขใหม่ไม่ได้สัปดาห์นี้ จึงไม่ตั้งราคาที่คุ้ม",
+      "lessons": [
+        "L006",
+        "L008"
+      ]
+    },
+    {
+      "ticker": "ADMA",
+      "action": "watch",
+      "category": "fast-grower",
+      "theme": "health",
+      "about": "ผลิตยาภูมิคุ้มกันจากพลาสมาเลือดให้ผู้ป่วยภูมิคุ้มกันบกพร่อง",
+      "why": "ไม่ซื้อ: สินค้าคงคลัง $266.1M (+29% จากสิ้นปี 2025) ขณะรายได้ถึงไตรมาส 3 +2% เป็นธงแดงในเช็กลิสต์ Lynch และราคาขึ้นแรงเป็น $14.21 (เหนือเส้น 30 สัปดาห์ 46%) อย่าไล่ (L006)",
+      "lessons": [
+        "L003",
+        "L006"
+      ]
+    }
+  ],
+  "nextWatch": [
+    "HQY งบ 1 ธ.ค. และ DG งบ 3 ธ.ค. (ดูราคาปิดหลังงบ ก่อนตั้งซื้อ L003)",
+    "การจ้างงาน พ.ย. 4 ธ.ค. เฟด 8–9 ธ.ค. CPI 10 ธ.ค. ยอดขาย พ.ย. ของ TSMC (~10 ธ.ค.)",
+    "UNH ไกด์ปี 2027 (ก่อนสิ้นปี) VST ถ้าปิดต่ำกว่า $110.63 ทบทวนเรื่อง และตรวจวันรายงาน ERCOT/PUCT (L012)",
+    "รายการอยากได้: CI (stage 2 เหนือ ~$280 ราคาคุ้ม 1:2 ≈ $277) DUOL ≈ $128 PEP PG ADMA รอตัวเลขใหม่"
+  ],
+  "model": "claude-opus-5-5"
+}
