@@ -1,159 +1,159 @@
 {
- "updatedAt": "2026-12-16T09:35:36.930Z",
- "closedThrough": "2026-12-15",
- "valueUsd": 9221.11,
+ "updatedAt": "2026-12-17T01:53:06.107Z",
+ "closedThrough": "2026-12-16",
+ "valueUsd": 9332.34,
  "cashUsd": 3520.46,
- "returnPct": -7.789,
- "spyReturnPct": -10.529,
- "leadPct": 2.74,
+ "returnPct": -6.677,
+ "spyReturnPct": -9.544,
+ "leadPct": 2.867,
  "stages": {
   "VST": {
    "stage": 4,
-   "closeUsd": 127.6,
-   "ma30wUsd": 143.66,
-   "vsMaPct": -11.18,
-   "maSlopePct": -2.14,
-   "relStrengthPct": -12.09,
-   "weekOf": "2026-12-14"
+   "closeUsd": 129.42,
+   "ma30wUsd": 143.72,
+   "vsMaPct": -9.95,
+   "maSlopePct": -2.1,
+   "relStrengthPct": -9.73,
+   "weekOf": "2026-12-15"
   },
   "TOST": {
-   "stage": 2,
-   "closeUsd": 32.45,
-   "ma30wUsd": 31.25,
-   "vsMaPct": 3.83,
-   "maSlopePct": 3.89,
-   "relStrengthPct": 11.29,
-   "weekOf": "2026-12-14"
+   "stage": 3,
+   "closeUsd": 31.06,
+   "ma30wUsd": 31.21,
+   "vsMaPct": -0.47,
+   "maSlopePct": 3.74,
+   "relStrengthPct": 7.96,
+   "weekOf": "2026-12-15"
   },
   "TSM": {
    "stage": 4,
-   "closeUsd": 323.2,
-   "ma30wUsd": 409.29,
-   "vsMaPct": -21.03,
-   "maSlopePct": -2.01,
-   "relStrengthPct": -13.07,
-   "weekOf": "2026-12-14"
+   "closeUsd": 317.41,
+   "ma30wUsd": 409.1,
+   "vsMaPct": -22.41,
+   "maSlopePct": -2.06,
+   "relStrengthPct": -13.52,
+   "weekOf": "2026-12-15"
   },
   "UNH": {
    "stage": 4,
-   "closeUsd": 339.82,
-   "ma30wUsd": 392.14,
-   "vsMaPct": -13.34,
-   "maSlopePct": -1.14,
-   "relStrengthPct": -2.03,
-   "weekOf": "2026-12-14"
+   "closeUsd": 337.76,
+   "ma30wUsd": 392.07,
+   "vsMaPct": -13.85,
+   "maSlopePct": -1.16,
+   "relStrengthPct": -1.39,
+   "weekOf": "2026-12-15"
   },
   "CI": {
-   "stage": 3,
-   "closeUsd": 255.42,
-   "ma30wUsd": 282.42,
-   "vsMaPct": -9.56,
-   "maSlopePct": -0.96,
-   "relStrengthPct": -5.61,
-   "weekOf": "2026-12-14"
+   "stage": 4,
+   "closeUsd": 249.53,
+   "ma30wUsd": 282.22,
+   "vsMaPct": -11.58,
+   "maSlopePct": -1.03,
+   "relStrengthPct": -6.58,
+   "weekOf": "2026-12-15"
   },
   "HQY": {
-   "stage": 2,
-   "closeUsd": 99.54,
-   "ma30wUsd": 96.18,
-   "vsMaPct": 3.49,
-   "maSlopePct": 2.01,
-   "relStrengthPct": 14.02,
-   "weekOf": "2026-12-14"
+   "stage": 3,
+   "closeUsd": 96.03,
+   "ma30wUsd": 96.06,
+   "vsMaPct": -0.04,
+   "maSlopePct": 1.88,
+   "relStrengthPct": 11.47,
+   "weekOf": "2026-12-15"
   },
   "DG": {
    "stage": 2,
-   "closeUsd": 139.17,
-   "ma30wUsd": 125.63,
-   "vsMaPct": 10.78,
-   "maSlopePct": 3.25,
-   "relStrengthPct": 12.13,
-   "weekOf": "2026-12-14"
+   "closeUsd": 137.2,
+   "ma30wUsd": 125.56,
+   "vsMaPct": 9.27,
+   "maSlopePct": 3.2,
+   "relStrengthPct": 11.97,
+   "weekOf": "2026-12-15"
   },
   "DUOL": {
    "stage": 2,
-   "closeUsd": 161.4,
+   "closeUsd": 161.3,
    "ma30wUsd": 139.92,
-   "vsMaPct": 15.35,
+   "vsMaPct": 15.28,
    "maSlopePct": 5.17,
-   "relStrengthPct": 27.46,
-   "weekOf": "2026-12-14"
+   "relStrengthPct": 28.98,
+   "weekOf": "2026-12-15"
   },
   "PG": {
    "stage": 2,
-   "closeUsd": 172.72,
-   "ma30wUsd": 153.99,
-   "vsMaPct": 12.16,
-   "maSlopePct": 2.55,
-   "relStrengthPct": 17.78,
-   "weekOf": "2026-12-14"
+   "closeUsd": 171.84,
+   "ma30wUsd": 153.96,
+   "vsMaPct": 11.61,
+   "maSlopePct": 2.53,
+   "relStrengthPct": 18.67,
+   "weekOf": "2026-12-15"
   },
   "PEP": {
-   "stage": 1,
-   "closeUsd": 138.81,
-   "ma30wUsd": 138.16,
-   "vsMaPct": 0.47,
-   "maSlopePct": -1.34,
-   "relStrengthPct": -1.2,
-   "weekOf": "2026-12-14"
+   "stage": 4,
+   "closeUsd": 137.36,
+   "ma30wUsd": 138.11,
+   "vsMaPct": -0.54,
+   "maSlopePct": -1.37,
+   "relStrengthPct": -0.98,
+   "weekOf": "2026-12-15"
   },
   "ADMA": {
    "stage": 2,
-   "closeUsd": 12.72,
+   "closeUsd": 12.48,
    "ma30wUsd": 10.18,
-   "vsMaPct": 24.9,
-   "maSlopePct": 6.01,
-   "relStrengthPct": 11.95,
-   "weekOf": "2026-12-14"
+   "vsMaPct": 22.64,
+   "maSlopePct": 5.92,
+   "relStrengthPct": 11.26,
+   "weekOf": "2026-12-15"
   },
   "DXCM": {
    "stage": 3,
-   "closeUsd": 77.54,
-   "ma30wUsd": 80.59,
-   "vsMaPct": -3.78,
-   "maSlopePct": 2.42,
-   "relStrengthPct": 7.82,
-   "weekOf": "2026-12-14"
+   "closeUsd": 76.76,
+   "ma30wUsd": 80.56,
+   "vsMaPct": -4.72,
+   "maSlopePct": 2.39,
+   "relStrengthPct": 8.1,
+   "weekOf": "2026-12-15"
   }
  },
- "themeReturnPct": -6.844,
+ "themeReturnPct": -6.41,
  "dividendsUsd": 8.88,
  "holdings": [
   {
    "ticker": "VST",
    "units": 13.328869,
    "avgCostUsd": 150.0502,
-   "priceUsd": 129.42,
-   "valueUsd": 1725.02,
-   "unrealizedPct": -13.75,
-   "weightPct": 18.71
+   "priceUsd": 130.27,
+   "valueUsd": 1736.35,
+   "unrealizedPct": -13.18,
+   "weightPct": 18.61
   },
   {
    "ticker": "TOST",
    "units": 53.601339,
    "avgCostUsd": 29.85,
-   "priceUsd": 31.06,
-   "valueUsd": 1664.86,
-   "unrealizedPct": 4.05,
+   "priceUsd": 31.43,
+   "valueUsd": 1684.69,
+   "unrealizedPct": 5.29,
    "weightPct": 18.05
   },
   {
    "ticker": "TSM",
    "units": 4.847192,
    "avgCostUsd": 412.61,
-   "priceUsd": 317.41,
-   "valueUsd": 1538.55,
-   "unrealizedPct": -23.07,
-   "weightPct": 16.69
+   "priceUsd": 333.4,
+   "valueUsd": 1616.05,
+   "unrealizedPct": -19.2,
+   "weightPct": 17.32
   },
   {
    "ticker": "UNH",
    "units": 2.286302,
    "avgCostUsd": 349.91,
-   "priceUsd": 337.76,
-   "valueUsd": 772.22,
-   "unrealizedPct": -3.47,
-   "weightPct": 8.37
+   "priceUsd": 338.88,
+   "valueUsd": 774.78,
+   "unrealizedPct": -3.15,
+   "weightPct": 8.3
   }
  ],
  "orders": [
@@ -738,12 +738,21 @@
    }
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-15",
    "valueUsd": 9221.11,
    "spyUsd": 8947.12,
    "themesUsd": 9315.59,
    "extraUsd": {
     "VGT": 8070
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "valueUsd": 9332.34,
+   "spyUsd": 9045.61,
+   "themesUsd": 9358.99,
+   "extraUsd": {
+    "VGT": 8279.2
    }
   }
  ],
@@ -764,12 +773,12 @@
    "action": "buy",
    "fromDate": "2026-10-14",
    "fromPrice": 29.85,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": 8.71,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 18.09,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": 4.05,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 14.58,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -777,12 +786,12 @@
    "action": "buy",
    "fromDate": "2026-10-14",
    "fromPrice": 151.79,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": -15.94,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": -6.56,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": -14.74,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": -4.21,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -790,12 +799,12 @@
    "action": "buy",
    "fromDate": "2026-10-14",
    "fromPrice": 59.18,
-   "toDate": "2026-12-14",
-   "toPrice": 56.92,
-   "returnPct": -3.82,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 5.56,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 57.02,
+   "returnPct": -3.65,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 6.88,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -803,12 +812,12 @@
    "action": "buy",
    "fromDate": "2026-10-16",
    "fromPrice": 412.61,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -21.67,
-   "spyReturnPct": -8.62,
-   "vsSpyPct": -13.05,
-   "sessions": 40
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -23.07,
+   "spyReturnPct": -9.78,
+   "vsSpyPct": -13.29,
+   "sessions": 41
   },
   {
    "reportDate": "2026-10-13",
@@ -816,12 +825,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 60.99,
-   "toDate": "2026-12-14",
-   "toPrice": 66.64,
-   "returnPct": 9.26,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 18.64,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 66.4,
+   "returnPct": 8.87,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 19.4,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -829,12 +838,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 116.82,
-   "toDate": "2026-12-14",
-   "toPrice": 100.95,
-   "returnPct": -13.59,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": -4.21,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 99.97,
+   "returnPct": -14.42,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": -3.9,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -842,12 +851,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 154.19,
-   "toDate": "2026-12-14",
-   "toPrice": 138.49,
-   "returnPct": -10.18,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": -0.8,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 135.63,
+   "returnPct": -12.04,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": -1.51,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -855,12 +864,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 262.19,
-   "toDate": "2026-12-14",
-   "toPrice": 431.93,
-   "returnPct": 64.74,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 74.12,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 432.54,
+   "returnPct": 64.97,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 75.5,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -868,12 +877,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 169.53,
-   "toDate": "2026-12-14",
-   "toPrice": 149.27,
-   "returnPct": -11.95,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": -2.57,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 146.06,
+   "returnPct": -13.84,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": -3.32,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -881,12 +890,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 14.13,
-   "toDate": "2026-12-14",
-   "toPrice": 11.78,
-   "returnPct": -16.63,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": -7.25,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 11.83,
+   "returnPct": -16.28,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": -5.75,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -894,12 +903,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 1208.74,
-   "toDate": "2026-12-14",
-   "toPrice": 1363.35,
-   "returnPct": 12.79,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 22.17,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 1347.48,
+   "returnPct": 11.48,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 22.01,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -907,12 +916,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 139.73,
-   "toDate": "2026-12-14",
-   "toPrice": 161.4,
-   "returnPct": 15.51,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 24.89,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 161.3,
+   "returnPct": 15.44,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 25.97,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -920,12 +929,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 75.52,
-   "toDate": "2026-12-14",
-   "toPrice": 95.12,
-   "returnPct": 25.95,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 35.33,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 93.89,
+   "returnPct": 24.32,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 34.85,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -933,12 +942,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 134.44,
-   "toDate": "2026-12-14",
-   "toPrice": 127.99,
-   "returnPct": -4.8,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 4.58,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 126.27,
+   "returnPct": -6.08,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 4.45,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -946,12 +955,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 179.08,
-   "toDate": "2026-12-14",
-   "toPrice": 143.36,
-   "returnPct": -19.95,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": -10.57,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 138.19,
+   "returnPct": -22.83,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": -12.3,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -959,12 +968,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 17.02,
-   "toDate": "2026-12-14",
-   "toPrice": 19.27,
-   "returnPct": 13.22,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 22.6,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 18.83,
+   "returnPct": 10.63,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 21.16,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-13",
@@ -972,12 +981,12 @@
    "action": "watch",
    "fromDate": "2026-10-14",
    "fromPrice": 30.14,
-   "toDate": "2026-12-14",
-   "toPrice": 35.75,
-   "returnPct": 18.61,
-   "spyReturnPct": -9.38,
-   "vsSpyPct": 27.99,
-   "sessions": 42
+   "toDate": "2026-12-15",
+   "toPrice": 35.25,
+   "returnPct": 16.95,
+   "spyReturnPct": -10.53,
+   "vsSpyPct": 27.48,
+   "sessions": 43
   },
   {
    "reportDate": "2026-10-19",
@@ -985,12 +994,12 @@
    "action": "sell",
    "fromDate": "2026-10-20",
    "fromPrice": 50.9,
-   "toDate": "2026-12-14",
-   "toPrice": 56.92,
-   "returnPct": 11.83,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": 21.14,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 57.02,
+   "returnPct": 12.02,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": 22.49,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -998,12 +1007,12 @@
    "action": "sell",
    "fromDate": "2026-10-20",
    "fromPrice": 32.65,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": -0.61,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": 8.7,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -4.87,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": 5.6,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1011,12 +1020,12 @@
    "action": "hold",
    "fromDate": "2026-10-20",
    "fromPrice": 425.08,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -23.97,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": -14.65,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -25.33,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": -14.86,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1024,12 +1033,12 @@
    "action": "buy",
    "fromDate": "2026-10-20",
    "fromPrice": 150.32,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": -15.11,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": -5.8,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": -13.9,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": -3.44,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1037,12 +1046,12 @@
    "action": "buy",
    "fromDate": "2026-10-23",
    "fromPrice": 140.16,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": -8.96,
-   "spyReturnPct": -8.23,
-   "vsSpyPct": -0.73,
-   "sessions": 35
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": -7.66,
+   "spyReturnPct": -9.4,
+   "vsSpyPct": 1.73,
+   "sessions": 36
   },
   {
    "reportDate": "2026-10-19",
@@ -1050,12 +1059,12 @@
    "action": "watch",
    "fromDate": "2026-10-20",
    "fromPrice": 272.46,
-   "toDate": "2026-12-14",
-   "toPrice": 431.93,
-   "returnPct": 58.53,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": 67.84,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 432.54,
+   "returnPct": 58.75,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": 69.22,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1063,12 +1072,12 @@
    "action": "watch",
    "fromDate": "2026-10-20",
    "fromPrice": 29.21,
-   "toDate": "2026-12-14",
-   "toPrice": 25.99,
-   "returnPct": -11.02,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": -1.71,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 25.93,
+   "returnPct": -11.23,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": -0.76,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1076,12 +1085,12 @@
    "action": "watch",
    "fromDate": "2026-10-20",
    "fromPrice": 124.37,
-   "toDate": "2026-12-14",
-   "toPrice": 100.95,
-   "returnPct": -18.83,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": -9.52,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 99.97,
+   "returnPct": -19.62,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": -9.15,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1089,12 +1098,12 @@
    "action": "watch",
    "fromDate": "2026-10-20",
    "fromPrice": 64.39,
-   "toDate": "2026-12-14",
-   "toPrice": 66.64,
-   "returnPct": 3.49,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": 12.81,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 66.4,
+   "returnPct": 3.12,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": 13.59,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1102,12 +1111,12 @@
    "action": "watch",
    "fromDate": "2026-10-20",
    "fromPrice": 157.91,
-   "toDate": "2026-12-14",
-   "toPrice": 138.49,
-   "returnPct": -12.3,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": -2.99,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 135.63,
+   "returnPct": -14.11,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": -3.64,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1115,12 +1124,12 @@
    "action": "watch",
    "fromDate": "2026-10-20",
    "fromPrice": 164.94,
-   "toDate": "2026-12-14",
-   "toPrice": 149.27,
-   "returnPct": -9.5,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": -0.19,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 146.06,
+   "returnPct": -11.45,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": -0.98,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-19",
@@ -1128,12 +1137,12 @@
    "action": "watch",
    "fromDate": "2026-10-20",
    "fromPrice": 516.07,
-   "toDate": "2026-12-14",
-   "toPrice": 514.27,
-   "returnPct": -0.35,
-   "spyReturnPct": -9.31,
-   "vsSpyPct": 8.96,
-   "sessions": 38
+   "toDate": "2026-12-15",
+   "toPrice": 511.75,
+   "returnPct": -0.84,
+   "spyReturnPct": -10.46,
+   "vsSpyPct": 9.63,
+   "sessions": 39
   },
   {
    "reportDate": "2026-10-26",
@@ -1141,12 +1150,12 @@
    "action": "hold",
    "fromDate": "2026-10-26",
    "fromPrice": 424.37,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -23.84,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": -14.96,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -25.2,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": -15.17,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1154,12 +1163,12 @@
    "action": "hold",
    "fromDate": "2026-10-26",
    "fromPrice": 141.73,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": -9.97,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": -1.09,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": -8.69,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": 1.35,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1167,12 +1176,12 @@
    "action": "hold",
    "fromDate": "2026-10-26",
    "fromPrice": 32.13,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": 1,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": 9.87,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -3.33,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": 6.7,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1180,12 +1189,12 @@
    "action": "watch",
    "fromDate": "2026-10-26",
    "fromPrice": 36.83,
-   "toDate": "2026-12-14",
-   "toPrice": 34.75,
-   "returnPct": -5.65,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": 3.23,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 35.48,
+   "returnPct": -3.67,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": 6.37,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1193,12 +1202,12 @@
    "action": "watch",
    "fromDate": "2026-10-26",
    "fromPrice": 11.065,
-   "toDate": "2026-12-14",
-   "toPrice": 12.72,
-   "returnPct": 14.96,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": 23.83,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 12.48,
+   "returnPct": 12.79,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": 22.82,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1206,12 +1215,12 @@
    "action": "watch",
    "fromDate": "2026-10-26",
    "fromPrice": 260.74,
-   "toDate": "2026-12-14",
-   "toPrice": 431.93,
-   "returnPct": 65.66,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": 74.53,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 432.54,
+   "returnPct": 65.89,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": 75.92,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1219,12 +1228,12 @@
    "action": "watch",
    "fromDate": "2026-10-26",
    "fromPrice": 128.01,
-   "toDate": "2026-12-14",
-   "toPrice": 100.95,
-   "returnPct": -21.14,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": -12.26,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 99.97,
+   "returnPct": -21.9,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": -11.87,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1232,12 +1241,12 @@
    "action": "watch",
    "fromDate": "2026-10-26",
    "fromPrice": 65.11,
-   "toDate": "2026-12-14",
-   "toPrice": 66.64,
-   "returnPct": 2.35,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": 11.23,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 66.4,
+   "returnPct": 1.98,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": 12.02,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1245,12 +1254,12 @@
    "action": "watch",
    "fromDate": "2026-10-26",
    "fromPrice": 163.68,
-   "toDate": "2026-12-14",
-   "toPrice": 138.49,
-   "returnPct": -15.39,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": -6.51,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 135.63,
+   "returnPct": -17.14,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": -7.1,
+   "sessions": 35
   },
   {
    "reportDate": "2026-10-26",
@@ -1258,12 +1267,12 @@
    "action": "buy",
    "fromDate": "2026-10-29",
    "fromPrice": 133.79,
-   "toDate": "2026-12-14",
-   "toPrice": 138.81,
-   "returnPct": 3.75,
-   "spyReturnPct": -9.35,
-   "vsSpyPct": 13.1,
-   "sessions": 31
+   "toDate": "2026-12-15",
+   "toPrice": 137.36,
+   "returnPct": 2.67,
+   "spyReturnPct": -10.5,
+   "vsSpyPct": 13.17,
+   "sessions": 32
   },
   {
    "reportDate": "2026-10-26",
@@ -1271,12 +1280,12 @@
    "action": "watch",
    "fromDate": "2026-10-26",
    "fromPrice": 159.92,
-   "toDate": "2026-12-14",
-   "toPrice": 172.72,
-   "returnPct": 8,
-   "spyReturnPct": -8.88,
-   "vsSpyPct": 16.88,
-   "sessions": 34
+   "toDate": "2026-12-15",
+   "toPrice": 171.84,
+   "returnPct": 7.45,
+   "spyReturnPct": -10.03,
+   "vsSpyPct": 17.49,
+   "sessions": 35
   },
   {
    "reportDate": "2026-11-02",
@@ -1284,12 +1293,12 @@
    "action": "hold",
    "fromDate": "2026-11-02",
    "fromPrice": 398.63,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -18.92,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": -11.65,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -20.37,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": -11.93,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-02",
@@ -1297,12 +1306,12 @@
    "action": "hold",
    "fromDate": "2026-11-02",
    "fromPrice": 134.61,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": -5.21,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": 2.06,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": -3.86,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": 4.59,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-02",
@@ -1310,12 +1319,12 @@
    "action": "hold",
    "fromDate": "2026-11-02",
    "fromPrice": 33.42,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": -2.9,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": 4.37,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -7.06,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": 1.39,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-02",
@@ -1323,12 +1332,12 @@
    "action": "watch",
    "fromDate": "2026-11-02",
    "fromPrice": 37.91,
-   "toDate": "2026-12-14",
-   "toPrice": 34.75,
-   "returnPct": -8.34,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": -1.07,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 35.48,
+   "returnPct": -6.41,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": 2.04,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-02",
@@ -1336,12 +1345,12 @@
    "action": "watch",
    "fromDate": "2026-11-02",
    "fromPrice": 11.06,
-   "toDate": "2026-12-14",
-   "toPrice": 12.72,
-   "returnPct": 15.01,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": 22.28,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 12.48,
+   "returnPct": 12.84,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": 21.29,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-02",
@@ -1349,12 +1358,12 @@
    "action": "watch",
    "fromDate": "2026-11-02",
    "fromPrice": 163.56,
-   "toDate": "2026-12-14",
-   "toPrice": 172.72,
-   "returnPct": 5.6,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": 12.87,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 171.84,
+   "returnPct": 5.06,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": 13.51,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-02",
@@ -1362,12 +1371,12 @@
    "action": "watch",
    "fromDate": "2026-11-02",
    "fromPrice": 400.44,
-   "toDate": "2026-12-14",
-   "toPrice": 339.82,
-   "returnPct": -15.14,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": -7.87,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 337.76,
+   "returnPct": -15.65,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": -7.21,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-02",
@@ -1375,12 +1384,12 @@
    "action": "watch",
    "fromDate": "2026-11-02",
    "fromPrice": 140.42,
-   "toDate": "2026-12-14",
-   "toPrice": 138.81,
-   "returnPct": -1.15,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": 6.12,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 137.36,
+   "returnPct": -2.18,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": 6.27,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-02",
@@ -1388,12 +1397,12 @@
    "action": "watch",
    "fromDate": "2026-11-02",
    "fromPrice": 52.31,
-   "toDate": "2026-12-14",
-   "toPrice": 42.68,
-   "returnPct": -18.41,
-   "spyReturnPct": -7.27,
-   "vsSpyPct": -11.14,
-   "sessions": 29
+   "toDate": "2026-12-15",
+   "toPrice": 41.79,
+   "returnPct": -20.11,
+   "spyReturnPct": -8.45,
+   "vsSpyPct": -11.66,
+   "sessions": 30
   },
   {
    "reportDate": "2026-11-09",
@@ -1401,12 +1410,12 @@
    "action": "hold",
    "fromDate": "2026-11-10",
    "fromPrice": 396.48,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -18.48,
-   "spyReturnPct": -7,
-   "vsSpyPct": -11.48,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -19.94,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": -11.76,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1414,12 +1423,12 @@
    "action": "hold",
    "fromDate": "2026-11-10",
    "fromPrice": 131.18,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": -2.73,
-   "spyReturnPct": -7,
-   "vsSpyPct": 4.27,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": -1.34,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": 6.84,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1427,12 +1436,12 @@
    "action": "hold",
    "fromDate": "2026-11-10",
    "fromPrice": 34.52,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": -6,
-   "spyReturnPct": -7,
-   "vsSpyPct": 1,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -10.02,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": -1.84,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1440,12 +1449,12 @@
    "action": "buy",
    "fromDate": "2026-11-10",
    "fromPrice": 405.12,
-   "toDate": "2026-12-14",
-   "toPrice": 339.82,
-   "returnPct": -16.12,
-   "spyReturnPct": -7,
-   "vsSpyPct": -9.12,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 337.76,
+   "returnPct": -16.63,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": -8.45,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1453,12 +1462,12 @@
    "action": "watch",
    "fromDate": "2026-11-10",
    "fromPrice": 12.67,
-   "toDate": "2026-12-14",
-   "toPrice": 12.72,
-   "returnPct": 0.39,
-   "spyReturnPct": -7,
-   "vsSpyPct": 7.39,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 12.48,
+   "returnPct": -1.5,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": 6.68,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1466,12 +1475,12 @@
    "action": "watch",
    "fromDate": "2026-11-10",
    "fromPrice": 168.66,
-   "toDate": "2026-12-14",
-   "toPrice": 172.72,
-   "returnPct": 2.41,
-   "spyReturnPct": -7,
-   "vsSpyPct": 9.41,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 171.84,
+   "returnPct": 1.89,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": 10.07,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1479,12 +1488,12 @@
    "action": "watch",
    "fromDate": "2026-11-10",
    "fromPrice": 143.61,
-   "toDate": "2026-12-14",
-   "toPrice": 138.81,
-   "returnPct": -3.34,
-   "spyReturnPct": -7,
-   "vsSpyPct": 3.66,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 137.36,
+   "returnPct": -4.35,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": 3.83,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1492,12 +1501,12 @@
    "action": "watch",
    "fromDate": "2026-11-10",
    "fromPrice": 49.9,
-   "toDate": "2026-12-14",
-   "toPrice": 42.68,
-   "returnPct": -14.47,
-   "spyReturnPct": -7,
-   "vsSpyPct": -7.47,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 41.79,
+   "returnPct": -16.25,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": -8.07,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1505,12 +1514,12 @@
    "action": "watch",
    "fromDate": "2026-11-10",
    "fromPrice": 33.55,
-   "toDate": "2026-12-14",
-   "toPrice": 34.75,
-   "returnPct": 3.58,
-   "spyReturnPct": -7,
-   "vsSpyPct": 10.58,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 35.48,
+   "returnPct": 5.75,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": 13.93,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-09",
@@ -1518,12 +1527,12 @@
    "action": "watch",
    "fromDate": "2026-11-10",
    "fromPrice": 73.35,
-   "toDate": "2026-12-14",
-   "toPrice": 75.6,
-   "returnPct": 3.07,
-   "spyReturnPct": -7,
-   "vsSpyPct": 10.07,
-   "sessions": 23
+   "toDate": "2026-12-15",
+   "toPrice": 76,
+   "returnPct": 3.61,
+   "spyReturnPct": -8.18,
+   "vsSpyPct": 11.79,
+   "sessions": 24
   },
   {
    "reportDate": "2026-11-16",
@@ -1531,12 +1540,12 @@
    "action": "hold",
    "fromDate": "2026-11-16",
    "fromPrice": 373.45,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -13.46,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": -7.71,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -15.01,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": -8.06,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1544,12 +1553,12 @@
    "action": "hold",
    "fromDate": "2026-11-16",
    "fromPrice": 130.16,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": -1.97,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": 3.78,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": -0.57,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": 6.38,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1557,12 +1566,12 @@
    "action": "hold",
    "fromDate": "2026-11-16",
    "fromPrice": 35,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": -7.29,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": -1.54,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -11.26,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": -4.31,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1570,12 +1579,12 @@
    "action": "buy",
    "fromDate": "2026-11-17",
    "fromPrice": 389.68,
-   "toDate": "2026-12-14",
-   "toPrice": 339.82,
-   "returnPct": -12.8,
-   "spyReturnPct": -4.78,
-   "vsSpyPct": -8.02,
-   "sessions": 18
+   "toDate": "2026-12-15",
+   "toPrice": 337.76,
+   "returnPct": -13.32,
+   "spyReturnPct": -5.99,
+   "vsSpyPct": -7.33,
+   "sessions": 19
   },
   {
    "reportDate": "2026-11-16",
@@ -1583,12 +1592,12 @@
    "action": "watch",
    "fromDate": "2026-11-16",
    "fromPrice": 13.47,
-   "toDate": "2026-12-14",
-   "toPrice": 12.72,
-   "returnPct": -5.57,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": 0.18,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 12.48,
+   "returnPct": -7.35,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": -0.41,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1596,12 +1605,12 @@
    "action": "watch",
    "fromDate": "2026-11-16",
    "fromPrice": 69.22,
-   "toDate": "2026-12-14",
-   "toPrice": 75.6,
-   "returnPct": 9.22,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": 14.96,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 76,
+   "returnPct": 9.79,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": 16.74,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1609,12 +1618,12 @@
    "action": "watch",
    "fromDate": "2026-11-16",
    "fromPrice": 146.43,
-   "toDate": "2026-12-14",
-   "toPrice": 138.81,
-   "returnPct": -5.2,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": 0.54,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 137.36,
+   "returnPct": -6.19,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": 0.75,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1622,12 +1631,12 @@
    "action": "watch",
    "fromDate": "2026-11-16",
    "fromPrice": 173.02,
-   "toDate": "2026-12-14",
-   "toPrice": 172.72,
-   "returnPct": -0.17,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": 5.57,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 171.84,
+   "returnPct": -0.68,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": 6.26,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1635,12 +1644,12 @@
    "action": "watch",
    "fromDate": "2026-11-16",
    "fromPrice": 50.08,
-   "toDate": "2026-12-14",
-   "toPrice": 42.68,
-   "returnPct": -14.78,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": -9.03,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 41.79,
+   "returnPct": -16.55,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": -9.61,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1648,12 +1657,12 @@
    "action": "watch",
    "fromDate": "2026-11-16",
    "fromPrice": 41.6,
-   "toDate": "2026-12-14",
-   "toPrice": 39.51,
-   "returnPct": -5.02,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": 0.72,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 39.89,
+   "returnPct": -4.11,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": 2.83,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1661,12 +1670,12 @@
    "action": "watch",
    "fromDate": "2026-11-16",
    "fromPrice": 136.18,
-   "toDate": "2026-12-14",
-   "toPrice": 139.17,
-   "returnPct": 2.2,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": 7.94,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 137.2,
+   "returnPct": 0.75,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": 7.69,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-16",
@@ -1674,12 +1683,12 @@
    "action": "watch",
    "fromDate": "2026-11-16",
    "fromPrice": 48.17,
-   "toDate": "2026-12-14",
-   "toPrice": 44.13,
-   "returnPct": -8.39,
-   "spyReturnPct": -5.75,
-   "vsSpyPct": -2.64,
-   "sessions": 19
+   "toDate": "2026-12-15",
+   "toPrice": 42.46,
+   "returnPct": -11.85,
+   "spyReturnPct": -6.94,
+   "vsSpyPct": -4.91,
+   "sessions": 20
   },
   {
    "reportDate": "2026-11-23",
@@ -1687,12 +1696,12 @@
    "action": "hold",
    "fromDate": "2026-11-23",
    "fromPrice": 363.6,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -11.11,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": -7.67,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -12.7,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": -8.04,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1700,12 +1709,12 @@
    "action": "hold",
    "fromDate": "2026-11-23",
    "fromPrice": 336.08,
-   "toDate": "2026-12-14",
-   "toPrice": 339.82,
-   "returnPct": 1.11,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 4.55,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 337.76,
+   "returnPct": 0.5,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 5.17,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1713,12 +1722,12 @@
    "action": "hold",
    "fromDate": "2026-11-23",
    "fromPrice": 123.87,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": 3.01,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 6.45,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": 4.48,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 9.15,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1726,12 +1735,12 @@
    "action": "hold",
    "fromDate": "2026-11-23",
    "fromPrice": 32.47,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": -0.06,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 3.38,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -4.34,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 0.33,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1739,12 +1748,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 270.46,
-   "toDate": "2026-12-14",
-   "toPrice": 255.42,
-   "returnPct": -5.56,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": -2.12,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 249.53,
+   "returnPct": -7.74,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": -3.07,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1752,12 +1761,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 559.32,
-   "toDate": "2026-12-14",
-   "toPrice": 569.93,
-   "returnPct": 1.9,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 5.34,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 549.83,
+   "returnPct": -1.7,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 2.97,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1765,12 +1774,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 158.08,
-   "toDate": "2026-12-14",
-   "toPrice": 168.62,
-   "returnPct": 6.67,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 10.11,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 163.86,
+   "returnPct": 3.66,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 8.32,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1778,12 +1787,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 140.21,
-   "toDate": "2026-12-14",
-   "toPrice": 138.81,
-   "returnPct": -1,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 2.44,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 137.36,
+   "returnPct": -2.03,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 2.64,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1791,12 +1800,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 169.6,
-   "toDate": "2026-12-14",
-   "toPrice": 172.72,
-   "returnPct": 1.84,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 5.28,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 171.84,
+   "returnPct": 1.32,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 5.99,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1804,12 +1813,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 13.5,
-   "toDate": "2026-12-14",
-   "toPrice": 12.72,
-   "returnPct": -5.78,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": -2.34,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 12.48,
+   "returnPct": -7.56,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": -2.89,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1817,12 +1826,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 39.14,
-   "toDate": "2026-12-14",
-   "toPrice": 39.51,
-   "returnPct": 0.95,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 4.39,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 39.89,
+   "returnPct": 1.92,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 6.58,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1830,12 +1839,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 134.18,
-   "toDate": "2026-12-14",
-   "toPrice": 139.17,
-   "returnPct": 3.72,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 7.16,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 137.2,
+   "returnPct": 2.25,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 6.92,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1843,12 +1852,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 66.25,
-   "toDate": "2026-12-14",
-   "toPrice": 75.6,
-   "returnPct": 14.11,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 17.56,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 76,
+   "returnPct": 14.72,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 19.39,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1856,12 +1865,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 43.74,
-   "toDate": "2026-12-14",
-   "toPrice": 44.13,
-   "returnPct": 0.89,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": 4.33,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 42.46,
+   "returnPct": -2.93,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": 1.74,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-23",
@@ -1869,12 +1878,12 @@
    "action": "watch",
    "fromDate": "2026-11-23",
    "fromPrice": 46.16,
-   "toDate": "2026-12-14",
-   "toPrice": 42.68,
-   "returnPct": -7.54,
-   "spyReturnPct": -3.44,
-   "vsSpyPct": -4.1,
-   "sessions": 14
+   "toDate": "2026-12-15",
+   "toPrice": 41.79,
+   "returnPct": -9.47,
+   "spyReturnPct": -4.67,
+   "vsSpyPct": -4.8,
+   "sessions": 15
   },
   {
    "reportDate": "2026-11-30",
@@ -1882,12 +1891,12 @@
    "action": "hold",
    "fromDate": "2026-11-30",
    "fromPrice": 365.37,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -11.54,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": -6.7,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -13.13,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": -7.08,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1895,12 +1904,12 @@
    "action": "hold",
    "fromDate": "2026-11-30",
    "fromPrice": 355.13,
-   "toDate": "2026-12-14",
-   "toPrice": 339.82,
-   "returnPct": -4.31,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": 0.53,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 337.76,
+   "returnPct": -4.89,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": 1.16,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1908,12 +1917,12 @@
    "action": "hold",
    "fromDate": "2026-11-30",
    "fromPrice": 126.87,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": 0.58,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": 5.42,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": 2.01,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": 8.06,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1921,12 +1930,12 @@
    "action": "hold",
    "fromDate": "2026-11-30",
    "fromPrice": 34.26,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": -5.28,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": -0.44,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -9.34,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": -3.29,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1934,12 +1943,12 @@
    "action": "watch",
    "fromDate": "2026-11-30",
    "fromPrice": 271.29,
-   "toDate": "2026-12-14",
-   "toPrice": 255.42,
-   "returnPct": -5.85,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": -1.01,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 249.53,
+   "returnPct": -8.02,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": -1.97,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1947,12 +1956,12 @@
    "action": "watch",
    "fromDate": "2026-11-30",
    "fromPrice": 151.73,
-   "toDate": "2026-12-14",
-   "toPrice": 161.4,
-   "returnPct": 6.37,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": 11.22,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 161.3,
+   "returnPct": 6.31,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": 12.36,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1960,12 +1969,12 @@
    "action": "watch",
    "fromDate": "2026-11-30",
    "fromPrice": 94.63,
-   "toDate": "2026-12-14",
-   "toPrice": 99.54,
-   "returnPct": 5.19,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": 10.03,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 96.03,
+   "returnPct": 1.48,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": 7.53,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1973,12 +1982,12 @@
    "action": "watch",
    "fromDate": "2026-11-30",
    "fromPrice": 137.97,
-   "toDate": "2026-12-14",
-   "toPrice": 139.17,
-   "returnPct": 0.87,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": 5.71,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 137.2,
+   "returnPct": -0.56,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": 5.49,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1986,12 +1995,12 @@
    "action": "watch",
    "fromDate": "2026-11-30",
    "fromPrice": 142.19,
-   "toDate": "2026-12-14",
-   "toPrice": 138.81,
-   "returnPct": -2.38,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": 2.47,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 137.36,
+   "returnPct": -3.4,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": 2.65,
+   "sessions": 11
   },
   {
    "reportDate": "2026-11-30",
@@ -1999,12 +2008,12 @@
    "action": "watch",
    "fromDate": "2026-11-30",
    "fromPrice": 13.67,
-   "toDate": "2026-12-14",
-   "toPrice": 12.72,
-   "returnPct": -6.95,
-   "spyReturnPct": -4.84,
-   "vsSpyPct": -2.11,
-   "sessions": 10
+   "toDate": "2026-12-15",
+   "toPrice": 12.48,
+   "returnPct": -8.71,
+   "spyReturnPct": -6.05,
+   "vsSpyPct": -2.65,
+   "sessions": 11
   },
   {
    "reportDate": "2026-12-07",
@@ -2012,12 +2021,12 @@
    "action": "hold",
    "fromDate": "2026-12-07",
    "fromPrice": 340.8,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": -5.16,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": -1.88,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -6.86,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": -2.35,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2025,12 +2034,12 @@
    "action": "hold",
    "fromDate": "2026-12-07",
    "fromPrice": 358.6,
-   "toDate": "2026-12-14",
-   "toPrice": 339.82,
-   "returnPct": -5.24,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": -1.95,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 337.76,
+   "returnPct": -5.81,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": -1.3,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2038,12 +2047,12 @@
    "action": "hold",
    "fromDate": "2026-12-07",
    "fromPrice": 129.21,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": -1.25,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": 2.04,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": 0.16,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": 4.68,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2051,12 +2060,12 @@
    "action": "hold",
    "fromDate": "2026-12-07",
    "fromPrice": 34.74,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": -6.59,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": -3.3,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -10.59,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": -6.08,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2064,12 +2073,12 @@
    "action": "watch",
    "fromDate": "2026-12-07",
    "fromPrice": 269.63,
-   "toDate": "2026-12-14",
-   "toPrice": 255.42,
-   "returnPct": -5.27,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": -1.98,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 249.53,
+   "returnPct": -7.45,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": -2.94,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2077,12 +2086,12 @@
    "action": "watch",
    "fromDate": "2026-12-07",
    "fromPrice": 100.7,
-   "toDate": "2026-12-14",
-   "toPrice": 99.54,
-   "returnPct": -1.15,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": 2.14,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 96.03,
+   "returnPct": -4.64,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": -0.12,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2090,12 +2099,12 @@
    "action": "watch",
    "fromDate": "2026-12-07",
    "fromPrice": 139.56,
-   "toDate": "2026-12-14",
-   "toPrice": 139.17,
-   "returnPct": -0.28,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": 3.01,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 137.2,
+   "returnPct": -1.69,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": 2.83,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2103,12 +2112,12 @@
    "action": "watch",
    "fromDate": "2026-12-07",
    "fromPrice": 162.92,
-   "toDate": "2026-12-14",
-   "toPrice": 161.4,
-   "returnPct": -0.93,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": 2.35,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 161.3,
+   "returnPct": -0.99,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": 3.52,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2116,12 +2125,12 @@
    "action": "watch",
    "fromDate": "2026-12-07",
    "fromPrice": 176.77,
-   "toDate": "2026-12-14",
-   "toPrice": 172.72,
-   "returnPct": -2.29,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": 1,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 171.84,
+   "returnPct": -2.79,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": 1.73,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2129,12 +2138,12 @@
    "action": "watch",
    "fromDate": "2026-12-07",
    "fromPrice": 137.65,
-   "toDate": "2026-12-14",
-   "toPrice": 138.81,
-   "returnPct": 0.84,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": 4.13,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 137.36,
+   "returnPct": -0.21,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": 4.31,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-07",
@@ -2142,12 +2151,12 @@
    "action": "watch",
    "fromDate": "2026-12-07",
    "fromPrice": 13.15,
-   "toDate": "2026-12-14",
-   "toPrice": 12.72,
-   "returnPct": -3.27,
-   "spyReturnPct": -3.29,
-   "vsSpyPct": 0.02,
-   "sessions": 5
+   "toDate": "2026-12-15",
+   "toPrice": 12.48,
+   "returnPct": -5.1,
+   "spyReturnPct": -4.52,
+   "vsSpyPct": -0.58,
+   "sessions": 6
   },
   {
    "reportDate": "2026-12-14",
@@ -2155,12 +2164,12 @@
    "action": "hold",
    "fromDate": "2026-12-14",
    "fromPrice": 323.2,
-   "toDate": "2026-12-14",
-   "toPrice": 323.2,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 317.41,
+   "returnPct": -1.79,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": -0.52,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2168,12 +2177,12 @@
    "action": "hold",
    "fromDate": "2026-12-14",
    "fromPrice": 127.6,
-   "toDate": "2026-12-14",
-   "toPrice": 127.6,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 129.42,
+   "returnPct": 1.43,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": 2.7,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2181,12 +2190,12 @@
    "action": "hold",
    "fromDate": "2026-12-14",
    "fromPrice": 32.45,
-   "toDate": "2026-12-14",
-   "toPrice": 32.45,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 31.06,
+   "returnPct": -4.28,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": -3.01,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2194,12 +2203,12 @@
    "action": "hold",
    "fromDate": "2026-12-14",
    "fromPrice": 339.82,
-   "toDate": "2026-12-14",
-   "toPrice": 339.82,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 337.76,
+   "returnPct": -0.61,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": 0.66,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2207,12 +2216,12 @@
    "action": "watch",
    "fromDate": "2026-12-14",
    "fromPrice": 255.42,
-   "toDate": "2026-12-14",
-   "toPrice": 255.42,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 249.53,
+   "returnPct": -2.31,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": -1.04,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2220,12 +2229,12 @@
    "action": "watch",
    "fromDate": "2026-12-14",
    "fromPrice": 99.54,
-   "toDate": "2026-12-14",
-   "toPrice": 99.54,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 96.03,
+   "returnPct": -3.53,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": -2.26,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2233,12 +2242,12 @@
    "action": "watch",
    "fromDate": "2026-12-14",
    "fromPrice": 139.17,
-   "toDate": "2026-12-14",
-   "toPrice": 139.17,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 137.2,
+   "returnPct": -1.42,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": -0.15,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2246,12 +2255,12 @@
    "action": "watch",
    "fromDate": "2026-12-14",
    "fromPrice": 161.4,
-   "toDate": "2026-12-14",
-   "toPrice": 161.4,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 161.3,
+   "returnPct": -0.06,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": 1.21,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2259,12 +2268,12 @@
    "action": "watch",
    "fromDate": "2026-12-14",
    "fromPrice": 172.72,
-   "toDate": "2026-12-14",
-   "toPrice": 172.72,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 171.84,
+   "returnPct": -0.51,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": 0.76,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2272,12 +2281,12 @@
    "action": "watch",
    "fromDate": "2026-12-14",
    "fromPrice": 138.81,
-   "toDate": "2026-12-14",
-   "toPrice": 138.81,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 137.36,
+   "returnPct": -1.04,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": 0.23,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2285,12 +2294,12 @@
    "action": "watch",
    "fromDate": "2026-12-14",
    "fromPrice": 12.72,
-   "toDate": "2026-12-14",
-   "toPrice": 12.72,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 12.48,
+   "returnPct": -1.89,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": -0.62,
+   "sessions": 1
   },
   {
    "reportDate": "2026-12-14",
@@ -2298,12 +2307,12 @@
    "action": "watch",
    "fromDate": "2026-12-14",
    "fromPrice": 77.54,
-   "toDate": "2026-12-14",
-   "toPrice": 77.54,
-   "returnPct": 0,
-   "spyReturnPct": 0,
-   "vsSpyPct": 0,
-   "sessions": 0
+   "toDate": "2026-12-15",
+   "toPrice": 76.76,
+   "returnPct": -1.01,
+   "spyReturnPct": -1.27,
+   "vsSpyPct": 0.26,
+   "sessions": 1
   }
  ]
 }
