@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-29T03:55:29.275Z",
- "closedThrough": "2026-12-28",
- "valueUsd": 9819.83,
+ "updatedAt": "2026-12-30T02:05:50.091Z",
+ "closedThrough": "2026-12-29",
+ "valueUsd": 9754.79,
  "cashUsd": 3523.08,
- "returnPct": -1.802,
- "spyReturnPct": -3.769,
- "leadPct": 1.967,
+ "returnPct": -2.452,
+ "spyReturnPct": -4.07,
+ "leadPct": 1.617,
  "stages": {
   "VST": {
    "stage": 1,
@@ -80,44 +80,44 @@
    "weekOf": "2026-12-28"
   }
  },
- "themeReturnPct": -1.38,
+ "themeReturnPct": -1.309,
  "dividendsUsd": 11.49,
  "holdings": [
   {
    "ticker": "VST",
    "units": 13.328869,
    "avgCostUsd": 150.0502,
-   "priceUsd": 147.99,
-   "valueUsd": 1972.54,
-   "unrealizedPct": -1.37,
-   "weightPct": 20.09
+   "priceUsd": 146.81,
+   "valueUsd": 1956.81,
+   "unrealizedPct": -2.16,
+   "weightPct": 20.06
   },
   {
    "ticker": "TOST",
    "units": 53.601339,
    "avgCostUsd": 29.85,
-   "priceUsd": 34.05,
-   "valueUsd": 1825.13,
-   "unrealizedPct": 14.07,
-   "weightPct": 18.59
+   "priceUsd": 33.68,
+   "valueUsd": 1805.29,
+   "unrealizedPct": 12.83,
+   "weightPct": 18.51
   },
   {
    "ticker": "TSM",
    "units": 4.847192,
    "avgCostUsd": 412.61,
-   "priceUsd": 348.03,
-   "valueUsd": 1686.97,
-   "unrealizedPct": -15.65,
-   "weightPct": 17.18
+   "priceUsd": 342.59,
+   "valueUsd": 1660.6,
+   "unrealizedPct": -16.97,
+   "weightPct": 17.02
   },
   {
    "ticker": "UNH",
    "units": 2.286302,
    "avgCostUsd": 349.91,
-   "priceUsd": 355.21,
-   "valueUsd": 812.12,
-   "unrealizedPct": 1.51,
-   "weightPct": 8.27
+   "priceUsd": 353.85,
+   "valueUsd": 809.01,
+   "unrealizedPct": 1.13,
+   "weightPct": 8.29
   }
  ],
  "orders": [
@@ -783,12 +783,12 @@
    }
   },
   {
-   "date": "2026-12-29",
-   "valueUsd": 9819.83,
-   "spyUsd": 9623.14,
-   "themesUsd": 9862.01,
+   "date": "2026-12-30",
+   "valueUsd": 9754.79,
+   "spyUsd": 9593.04,
+   "themesUsd": 9869.08,
    "extraUsd": {
-    "VGT": 8854.77
+    "VGT": 8808.35
    }
   }
  ],
