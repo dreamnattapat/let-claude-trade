@@ -1,0 +1,1691 @@
+{
+ "date": "2027-01-02",
+ "headline": "สัปดาห์ที่ 12: พอร์ต −2.3% SPY −2.3% ตะกร้า 5 ธีม −1.5% ถือ 4 ตัวไม่มีคำสั่ง VST ลง 6.8% กลับเข้า stage 4 คุ้มเสี่ยง TOST 1:0.9 และเช็ก 30 ธ.ค. ใช้สถานะกฎหมายชิปที่เก่า (ยืนยัน L012)",
+ "summary": "ผ่านไปราว 55 จากราว 126 รอบซื้อขาย คะแนนตอนนี้ส่วนใหญ่ยังเป็นโชค ไม่ใช่หลักฐานว่าวิธีดีหรือแย่: ตั้งแต่เริ่มถึงปิด 31 ธ.ค. พอร์ต −3.93% ดีกว่า SPY (−5.75%) 1.8 จุด แต่ยังแพ้ตะกร้า 5 ธีม (−2.62%) 1.3 จุด ช่วงปิด 24→31 ธ.ค. พอร์ต −2.33% SPY −2.27% ตะกร้า −1.46% ตลาดลงสามวันติดท้ายปีจากหุ้นเทคใหญ่ หุ้นชิปก่อนกฎหมายคุมส่งออกมีผล น้ำมันและผลตอบแทนพันธบัตรขึ้น (10 ปี ~5.0%) VST ลงหนักสุด 148.74→138.68 (−6.8%) โดยไม่พบข่าวบริษัทใหม่ และปิด 30 ธ.ค. กลับเข้า stage 4 ประชุมหน้าต้องเขียน review ตามกติกา (ข่าว Amazon และ PJM ยังอยู่ ไม่มี sellIf เกิด) สิ่งที่ถูก: คำตัดสินของประชุม 30 พ.ย. และเช็ก 2 ธ.ค. ที่ครบ 20 รอบสัปดาห์นี้ส่วนใหญ่ถูก (ถือ VST ใน stage 4 ไม่ขายที่ก้น +12.8 จุดเทียบ SPY ไม่ซื้อ CI stage 3 แล้วแพ้ SPY 2.1 จุด) ส่วน TSM (แพ้ SPY 6.1 จุดจากหุ้นชิปทั้งกลุ่ม) DUOL และ HQY ที่พลาด (+13.2 และ +9.3 จุด) เป็น unlucky ตามกฎ ไม่ใช่ข้อบกพร่อง ประชุม 28 ธ.ค. ทำตามที่ทบทวนก่อนขอ: ขยับเป้า TSM VST ตามกำไรและแก้จุดทบทวน VST ให้อยู่ในเพดาน 20% สิ่งที่ต้องแก้: เช็ก 30 ธ.ค. เขียนว่ากฎหมายคุมส่งออกชิป \"ยังรอลงนามถึง 2 ม.ค.\" จากแหล่ง 24 ธ.ค. ทั้งที่ 27–28 ธ.ค. มีรายงานว่าทรัมป์จะไม่ลงนามและให้มีผลเอง 1 ม.ค. (ยืนยัน L012 ข้อสรุปไม่ขายยังถูก เพราะไม่ได้จำกัด TSMC โดยตรง) และเช็กไม่ได้รายงาน MACD ของ VST หลังวิ่ง +23% ในเดือนเดียวตาม L007 คุ้มเสี่ยงที่ราคาปิด 31 ธ.ค.: TSM (550−339.09)÷(339.09−286.84) = 1:4.0 VST (192.44−138.68)÷(138.68−118.99) = 1:2.7 UNH (465.46−350.10)÷(350.10−305.87) = 1:2.6 แต่ TOST (38.35−33.43)÷(33.43−28.20) = 1:0.9 ต่ำกว่า 1:2 และใกล้ 1:1 เพราะราคาใกล้เป้า (ตามกฎไม่ใช่เหตุให้ลด แต่ห้ามเติม) ไม่มีตัวไหนห่างจุดทบทวนไม่ถึง 3% (ใกล้สุด UNH ราคาสูงกว่าจุดทบทวน 12.6% ของราคา) จุดทบทวน TSM และ TOST ยังเป็นค่าเก่าที่ลึกกว่าสูตร (17.6% และ 18%) ยังในเพดาน เป้า VST ยังใช้ P/E 19.38 ที่ไม่มีแหล่งใหม่ (L005) เป้า TSM $550 (+62%) มาจากเป้าเฉลี่ยต่ำสุดและต่ำกว่ามูลค่า Lynch จึงไม่หวานเกิน ไม่มีคำสั่งใหม่ ไม่มีคำสั่งช้า ไม่มีราคาในรายงานผิดใหม่ (priceChecks มีแค่ ADMA 16 พ.ย. ที่คุยแล้ว) ถือ 4 ตัว (ไม่เกิน 5) ใหญ่สุด VST 19.2% เทค (TSM+TOST) 35.8% ตัวขับ AI (TSM+VST) 36.4% หุ้นโตเร็ว 35.8% เงินสด 36.7% ข้อสังเกต: outcomes คิดถึงปิด 30 ธ.ค. ขณะที่มูลค่าพอร์ตคิดถึงปิด 31 ธ.ค. blind กับคำตัดสินสุดท้ายต่างกัน 29 จาก 167 ข้อ ช่องที่สำคัญยังเป็นการซื้อ VST 13 และ 19 ต.ค. RKLB LLY KRMN และ UNH 16–18 พ.ย. ที่ผลดูเป็นโชคร้ายหรือถูก แต่เหตุผลตอนตัดสินบกพร่อง (L003 L005 L010 L011) และ APP ที่ blind ให้ wrong แต่ทีมไม่ซื้อเพราะติดกติกาทุกครั้ง บทเรียนของเจ้าของ: L006 DG ทำจุดสูงใหม่ $144.42 หลังประชุมที่เตือน RSI อ่อนแล้วย่อเป็น $141.92 สอดคล้องแต่แค่ 2 รอบและตลาดลงด้วย จึงไม่นับ L007 ไม่มีกรณีที่ยืนยันได้ (VST ลงหลังวิ่งแรงแต่ตรวจ MACD จากข้อมูลในรีโปไม่ได้ ขอ Tempo ตรวจในประชุมหน้า) L008 ยังปนกัน: ตั้งแต่ 23 พ.ย. ตัวที่ยังลด (PEP −1.0% CI −2.3% UNH +4.0%) ยังแพ้ตัวใกล้จุดสูง (PG +2.5% DG +5.8%) แต่เป็นแนวโน้มเดิมที่นับค้านไปแล้ว และสัปดาห์นี้ทุกตัวลงพอ ๆ กัน จึงไม่ยืนยันไม่ค้าน ยังไม่เลิกใช้ ไม่มีบันทึกใหม่จากเจ้าของ ไม่มีบทเรียนใหม่ของทีม (คำตัดสินใหม่ที่ไม่ใช่ too-early ไม่มีข้อบกพร่องใหม่ที่เห็นได้ก่อน) บทเรียนที่ใช้อยู่ 12 ข้อ",
+ "score": {
+  "dreamPct": -3.925,
+  "spyPct": -5.745,
+  "weekDreamPct": -2.33,
+  "weekSpyPct": -2.27
+ },
+ "reviews": [
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-10-13",
+   "action": "buy",
+   "returnPct": 12.96,
+   "vsSpyPct": 18.16,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "53 รอบ +13.0% (เทียบ SPY +18.2 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-10-13",
+   "action": "buy",
+   "returnPct": -6.13,
+   "vsSpyPct": -0.94,
+   "verdict": "wrong",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ -6.1% (เทียบ SPY -0.9 จุด) · คงเดิม wrong: blind ให้ unlucky เพราะเรื่องไฟฟ้าแข็งขึ้นและแพ้ SPY แค่ 0.9 จุด แต่เป้า $208 ตอนซื้อใช้ P/E 20 ที่ไม่อ้างการเติบโต (ที่มา L005) ข้อบกพร่องเห็นได้ก่อนซื้อ ผลที่ฟื้นไม่ลบข้อบกพร่อง"
+  },
+  {
+   "ticker": "RKLB",
+   "reportDate": "2026-10-13",
+   "action": "buy",
+   "returnPct": -9.67,
+   "vsSpyPct": -4.47,
+   "verdict": "wrong",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ -9.7% (เทียบ SPY -4.5 จุด) · คงเดิม wrong: blind ให้ unlucky เพราะไม่มีข่าวทำลายเรื่อง แต่การซื้อตั้งจุดตัดขาดทุนแคบกว่าการแกว่งปกติของหุ้นอวกาศ (ที่มา L003) จึงโดนขายที่ก้น"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-10-13",
+   "action": "buy",
+   "returnPct": -17.26,
+   "vsSpyPct": -12.86,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "51 รอบ -17.3% (เทียบ SPY -12.9 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "EXEL",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": 9.99,
+   "vsSpyPct": 15.18,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ +10.0% (เทียบ SPY +15.2 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "HALO",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": -11.8,
+   "vsSpyPct": -6.6,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "53 รอบ -11.8% (เทียบ SPY -6.6 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "EOG",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": -3.07,
+   "vsSpyPct": 2.13,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "53 รอบ -3.1% (เทียบ SPY +2.1 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "APP",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": 88.85,
+   "vsSpyPct": 94.04,
+   "verdict": "unlucky",
+   "blindVerdict": "wrong",
+   "note": "53 รอบ +88.8% (เทียบ SPY +94.0 จุด) · คงเดิม unlucky: blind ให้ wrong เพราะแรงส่งธุรกิจโฆษณาเห็นได้ก่อนงบ (ขึ้น 61% ในสัปดาห์งบ Q3) แต่ทีมไม่ซื้อเพราะกติกา: 13 ต.ค. โควตาเทค 40% เต็ม, 19 ต.ค. ชนเพดานเทคและหุ้นโตเร็ว, 26 ต.ค. หนี้ต่อทุน 1.11 ไม่ผ่านกฎหนี้ การทำตามกฎไม่ใช่ข้อบกพร่อง จึงคง unlucky"
+  },
+  {
+   "ticker": "POWL",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": -7.27,
+   "vsSpyPct": -2.08,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "53 รอบ -7.3% (เทียบ SPY -2.1 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "PL",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": -17.62,
+   "vsSpyPct": -12.43,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "53 รอบ -17.6% (เทียบ SPY -12.4 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "LLY",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": 10.8,
+   "vsSpyPct": 15.99,
+   "verdict": "wrong",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ +10.8% (เทียบ SPY +16.0 จุด) · คงเดิม wrong: blind ให้ unlucky (พลาดหุ้นขึ้น) แต่ทีมปฏิเสธเพราะ \"P/E สูง\" โดยไม่คำนวณ Lynch ratio (ที่มา L010) ข้อบกพร่องอยู่ที่กระบวนการ"
+  },
+  {
+   "ticker": "DUOL",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": 22.43,
+   "vsSpyPct": 27.63,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ +22.4% (เทียบ SPY +27.6 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "TMDX",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": 22.47,
+   "vsSpyPct": 27.67,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ +22.5% (เทียบ SPY +27.7 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "BWXT",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": 1.84,
+   "vsSpyPct": 7.04,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ +1.8% (เทียบ SPY +7.0 จุด) · คงเดิม right: blind ให้ unlucky เพราะหุ้นขึ้นเกิน SPY ราว 5–8 จุดโดยไม่มีเรา แต่สำหรับหุ้นที่ไม่ได้ซื้อ ทีมใช้เกณฑ์พลาดเกินราว 10 จุด การพลาดหุ้นขึ้นไม่เสียเงิน และเหตุผลตอนไม่ซื้อยังสมเหตุผล"
+  },
+  {
+   "ticker": "FSLR",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": -18.17,
+   "vsSpyPct": -12.97,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "53 รอบ -18.2% (เทียบ SPY -13.0 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "FLY",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": 9.17,
+   "vsSpyPct": 14.36,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ +9.2% (เทียบ SPY +14.4 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "KRMN",
+   "reportDate": "2026-10-13",
+   "action": "watch",
+   "returnPct": 20.34,
+   "vsSpyPct": 25.53,
+   "verdict": "wrong",
+   "blindVerdict": "unlucky",
+   "note": "53 รอบ +20.3% (เทียบ SPY +25.5 จุด) · คงเดิม wrong: blind ให้ unlucky แต่ปฏิเสธด้วยเหตุผลบรรทัดเดียว ไม่คิด Lynch ratio และราคาที่คุ้ม 1:2 (หลักฐาน L010)"
+  },
+  {
+   "ticker": "RKLB",
+   "reportDate": "2026-10-19",
+   "action": "sell",
+   "returnPct": 5.03,
+   "vsSpyPct": 10.16,
+   "verdict": "wrong",
+   "blindVerdict": "unlucky",
+   "note": "49 รอบ +5.0% (เทียบ SPY +10.2 จุด) · คงเดิม wrong: blind ให้ unlucky เพราะไม่มีข่าวบริษัท แต่การขายเกิดจากจุดตัดขาดทุนอัตโนมัติที่แคบเกินการแกว่งปกติ (L003) ขายหลังซื้อแค่สัปดาห์เดียว ข้อบกพร่องเห็นได้ก่อน"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-10-19",
+   "action": "sell",
+   "returnPct": 3.28,
+   "vsSpyPct": 8.41,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "49 รอบ +3.3% (เทียบ SPY +8.4 จุด) · คงเดิม right: blind ให้ unlucky เพราะ TOST ชนะ SPY 8.4 จุดหลังขาย แต่นี่คือการลด 20% ตามกฎ (ธีมเทคเกิน 40% และหุ้นโตเร็วเกิน 70%) และยังถือ 80% ที่เหลือ การทำตามกฎถูก"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-10-19",
+   "action": "hold",
+   "returnPct": -19.69,
+   "vsSpyPct": -14.56,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "49 รอบ -19.7% (เทียบ SPY -14.6 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-10-19",
+   "action": "buy",
+   "returnPct": -5.22,
+   "vsSpyPct": -0.09,
+   "verdict": "wrong",
+   "blindVerdict": "right",
+   "note": "49 รอบ -5.2% (เทียบ SPY -0.1 จุด) · คงเดิม wrong: blind ให้ right เพราะเรื่องไฟฟ้าได้รับการยืนยัน แต่ผลตอนนี้แค่เท่า SPY (−0.1 จุด) และการเติมใช้เป้าจาก P/E 20 ที่ไม่อ้างการเติบโต (L005) ข้อบกพร่องอยู่ที่เหตุผล"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-10-19",
+   "action": "buy",
+   "returnPct": 1.66,
+   "vsSpyPct": 5.65,
+   "verdict": "wrong",
+   "blindVerdict": "right",
+   "note": "46 รอบ +1.7% (เทียบ SPY +5.7 จุด) · คงเดิม wrong: blind ให้ right เพราะชนะ SPY 5.7 จุด แต่คำสั่งนี้ได้ซื้อที่ $140.16 ห่างจุดทบทวนแค่ 5.2% น้อยกว่าการแกว่งวันเดียว (L003) ผลดีไม่ลบข้อบกพร่อง"
+  },
+  {
+   "ticker": "APP",
+   "reportDate": "2026-10-19",
+   "action": "watch",
+   "returnPct": 81.73,
+   "vsSpyPct": 86.86,
+   "verdict": "unlucky",
+   "blindVerdict": "wrong",
+   "note": "49 รอบ +81.7% (เทียบ SPY +86.9 จุด) · คงเดิม unlucky: blind ให้ wrong เพราะแรงส่งธุรกิจโฆษณาเห็นได้ก่อนงบ (ขึ้น 61% ในสัปดาห์งบ Q3) แต่ทีมไม่ซื้อเพราะกติกา: 13 ต.ค. โควตาเทค 40% เต็ม, 19 ต.ค. ชนเพดานเทคและหุ้นโตเร็ว, 26 ต.ค. หนี้ต่อทุน 1.11 ไม่ผ่านกฎหนี้ การทำตามกฎไม่ใช่ข้อบกพร่อง จึงคง unlucky"
+  },
+  {
+   "ticker": "AROC",
+   "reportDate": "2026-10-19",
+   "action": "watch",
+   "returnPct": -4.04,
+   "vsSpyPct": 1.09,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "49 รอบ -4.0% (เทียบ SPY +1.1 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "HALO",
+   "reportDate": "2026-10-19",
+   "action": "watch",
+   "returnPct": -17.15,
+   "vsSpyPct": -12.02,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "49 รอบ -17.1% (เทียบ SPY -12.0 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "EXEL",
+   "reportDate": "2026-10-19",
+   "action": "watch",
+   "returnPct": 4.18,
+   "vsSpyPct": 9.31,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "49 รอบ +4.2% (เทียบ SPY +9.3 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "EOG",
+   "reportDate": "2026-10-19",
+   "action": "watch",
+   "returnPct": -5.35,
+   "vsSpyPct": -0.22,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "49 รอบ -5.3% (เทียบ SPY -0.2 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "POWL",
+   "reportDate": "2026-10-19",
+   "action": "watch",
+   "returnPct": -4.69,
+   "vsSpyPct": 0.44,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "49 รอบ -4.7% (เทียบ SPY +0.4 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "CHE",
+   "reportDate": "2026-10-19",
+   "action": "watch",
+   "returnPct": -2.55,
+   "vsSpyPct": 2.58,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "49 รอบ -2.5% (เทียบ SPY +2.6 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-10-26",
+   "action": "hold",
+   "returnPct": -19.56,
+   "vsSpyPct": -14.88,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "45 รอบ -19.6% (เทียบ SPY -14.9 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-10-26",
+   "action": "hold",
+   "returnPct": 0.53,
+   "vsSpyPct": 5.2,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "45 รอบ +0.5% (เทียบ SPY +5.2 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-10-26",
+   "action": "hold",
+   "returnPct": 4.95,
+   "vsSpyPct": 9.62,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "45 รอบ +5.0% (เทียบ SPY +9.6 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "HRMY",
+   "reportDate": "2026-10-26",
+   "action": "watch",
+   "returnPct": 6.16,
+   "vsSpyPct": 10.84,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "45 รอบ +6.2% (เทียบ SPY +10.8 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-10-26",
+   "action": "watch",
+   "returnPct": 20.83,
+   "vsSpyPct": 25.5,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "45 รอบ +20.8% (เทียบ SPY +25.5 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "APP",
+   "reportDate": "2026-10-26",
+   "action": "watch",
+   "returnPct": 89.9,
+   "vsSpyPct": 94.57,
+   "verdict": "unlucky",
+   "blindVerdict": "wrong",
+   "note": "45 รอบ +89.9% (เทียบ SPY +94.6 จุด) · คงเดิม unlucky: blind ให้ wrong เพราะแรงส่งธุรกิจโฆษณาเห็นได้ก่อนงบ (ขึ้น 61% ในสัปดาห์งบ Q3) แต่ทีมไม่ซื้อเพราะกติกา: 13 ต.ค. โควตาเทค 40% เต็ม, 19 ต.ค. ชนเพดานเทคและหุ้นโตเร็ว, 26 ต.ค. หนี้ต่อทุน 1.11 ไม่ผ่านกฎหนี้ การทำตามกฎไม่ใช่ข้อบกพร่อง จึงคง unlucky"
+  },
+  {
+   "ticker": "HALO",
+   "reportDate": "2026-10-26",
+   "action": "watch",
+   "returnPct": -19.51,
+   "vsSpyPct": -14.83,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "45 รอบ -19.5% (เทียบ SPY -14.8 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "EXEL",
+   "reportDate": "2026-10-26",
+   "action": "watch",
+   "returnPct": 3.03,
+   "vsSpyPct": 7.7,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "45 รอบ +3.0% (เทียบ SPY +7.7 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "EOG",
+   "reportDate": "2026-10-26",
+   "action": "watch",
+   "returnPct": -8.69,
+   "vsSpyPct": -4.02,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "45 รอบ -8.7% (เทียบ SPY -4.0 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-10-26",
+   "action": "buy",
+   "returnPct": 3.73,
+   "vsSpyPct": 8.9,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "42 รอบ +3.7% (เทียบ SPY +8.9 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "PG",
+   "reportDate": "2026-10-26",
+   "action": "watch",
+   "returnPct": 8.71,
+   "vsSpyPct": 13.38,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "45 รอบ +8.7% (เทียบ SPY +13.4 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-11-02",
+   "action": "hold",
+   "returnPct": -14.36,
+   "vsSpyPct": -11.37,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "40 รอบ -14.4% (เทียบ SPY -11.4 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-11-02",
+   "action": "hold",
+   "returnPct": 5.85,
+   "vsSpyPct": 8.84,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "40 รอบ +5.8% (เทียบ SPY +8.8 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-11-02",
+   "action": "hold",
+   "returnPct": 0.9,
+   "vsSpyPct": 3.89,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "40 รอบ +0.9% (เทียบ SPY +3.9 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "HRMY",
+   "reportDate": "2026-11-02",
+   "action": "watch",
+   "returnPct": 3.14,
+   "vsSpyPct": 6.13,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "40 รอบ +3.1% (เทียบ SPY +6.1 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-11-02",
+   "action": "watch",
+   "returnPct": 20.89,
+   "vsSpyPct": 23.88,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "40 รอบ +20.9% (เทียบ SPY +23.9 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "PG",
+   "reportDate": "2026-11-02",
+   "action": "watch",
+   "returnPct": 6.29,
+   "vsSpyPct": 9.28,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "40 รอบ +6.3% (เทียบ SPY +9.3 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-11-02",
+   "action": "watch",
+   "returnPct": -12.72,
+   "vsSpyPct": -9.73,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "40 รอบ -12.7% (เทียบ SPY -9.7 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-11-02",
+   "action": "watch",
+   "returnPct": -1.17,
+   "vsSpyPct": 1.82,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "40 รอบ -1.2% (เทียบ SPY +1.8 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "SLB",
+   "reportDate": "2026-11-02",
+   "action": "watch",
+   "returnPct": -10.02,
+   "vsSpyPct": -7.03,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "40 รอบ -10.0% (เทียบ SPY -7.0 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-11-09",
+   "action": "hold",
+   "returnPct": -13.9,
+   "vsSpyPct": -11.19,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "34 รอบ -13.9% (เทียบ SPY -11.2 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-11-09",
+   "action": "hold",
+   "returnPct": 8.61,
+   "vsSpyPct": 11.32,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "34 รอบ +8.6% (เทียบ SPY +11.3 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-11-09",
+   "action": "hold",
+   "returnPct": -2.32,
+   "vsSpyPct": 0.39,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "34 รอบ -2.3% (เทียบ SPY +0.4 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-11-09",
+   "action": "buy",
+   "returnPct": -13.73,
+   "vsSpyPct": -11.02,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "34 รอบ -13.7% (เทียบ SPY -11.0 จุด) · คงเดิม right: blind ให้ unlucky จากราคาที่ลงหลังร่างกฎ CMS แต่คำสั่งตั้งราคา $380 นี้หมดอายุ 16 พ.ย. ไม่ได้ซื้อ ตัวเลขนี้คือถ้าซื้อที่ราคาวันนั้น คำสั่งหมดอายุคือแผนที่ทำงาน"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-11-09",
+   "action": "watch",
+   "returnPct": 5.52,
+   "vsSpyPct": 8.23,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "34 รอบ +5.5% (เทียบ SPY +8.2 จุด) · คงเดิม right: blind ให้ unlucky เพราะหุ้นขึ้นเกิน SPY ราว 5–8 จุดโดยไม่มีเรา แต่สำหรับหุ้นที่ไม่ได้ซื้อ ทีมใช้เกณฑ์พลาดเกินราว 10 จุด การพลาดหุ้นขึ้นไม่เสียเงิน และเหตุผลตอนไม่ซื้อยังสมเหตุผล"
+  },
+  {
+   "ticker": "PG",
+   "reportDate": "2026-11-09",
+   "action": "watch",
+   "returnPct": 3.08,
+   "vsSpyPct": 5.79,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "34 รอบ +3.1% (เทียบ SPY +5.8 จุด) · คงเดิม right: blind ให้ unlucky เพราะหุ้นขึ้นเกิน SPY ราว 5–8 จุดโดยไม่มีเรา แต่สำหรับหุ้นที่ไม่ได้ซื้อ ทีมใช้เกณฑ์พลาดเกินราว 10 จุด การพลาดหุ้นขึ้นไม่เสียเงิน และเหตุผลตอนไม่ซื้อยังสมเหตุผล"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-11-09",
+   "action": "watch",
+   "returnPct": -3.36,
+   "vsSpyPct": -0.65,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "34 รอบ -3.4% (เทียบ SPY -0.7 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "SLB",
+   "reportDate": "2026-11-09",
+   "action": "watch",
+   "returnPct": -5.67,
+   "vsSpyPct": -2.96,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "34 รอบ -5.7% (เทียบ SPY -3.0 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "HRMY",
+   "reportDate": "2026-11-09",
+   "action": "watch",
+   "returnPct": 16.54,
+   "vsSpyPct": 19.25,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "34 รอบ +16.5% (เทียบ SPY +19.2 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "CORT",
+   "reportDate": "2026-11-09",
+   "action": "watch",
+   "returnPct": 6.43,
+   "vsSpyPct": 9.14,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "34 รอบ +6.4% (เทียบ SPY +9.1 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-11-16",
+   "action": "hold",
+   "returnPct": -8.59,
+   "vsSpyPct": -7.19,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "30 รอบ -8.6% (เทียบ SPY -7.2 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-11-16",
+   "action": "hold",
+   "returnPct": 9.47,
+   "vsSpyPct": 10.86,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "30 รอบ +9.5% (เทียบ SPY +10.9 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-11-16",
+   "action": "hold",
+   "returnPct": -3.66,
+   "vsSpyPct": -2.26,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "30 รอบ -3.7% (เทียบ SPY -2.3 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-11-16",
+   "action": "buy",
+   "returnPct": -10.31,
+   "vsSpyPct": -9.92,
+   "verdict": "wrong",
+   "blindVerdict": "unlucky",
+   "note": "29 รอบ -10.3% (เทียบ SPY -9.9 จุด) · คงเดิม wrong: blind เองก็ชี้ว่าร่างกฎ CMS ออกวันเดียวกับการตัดสินใจ คงเดิม wrong เพราะคำสั่งค้างได้ซื้อในวันข่าวร่างกฎ CRUSH ที่ $349.91 ห่างจุดทบทวนแค่ 1% และเช็ก 18 พ.ย. ไม่ยกเลิก (ที่มา L011)"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-11-16",
+   "action": "watch",
+   "returnPct": -0.74,
+   "vsSpyPct": 0.66,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "30 รอบ -0.7% (เทียบ SPY +0.7 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "CORT",
+   "reportDate": "2026-11-16",
+   "action": "watch",
+   "returnPct": 12.79,
+   "vsSpyPct": 14.18,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "30 รอบ +12.8% (เทียบ SPY +14.2 จุด) · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-11-16",
+   "action": "watch",
+   "returnPct": -5.22,
+   "vsSpyPct": -3.83,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "30 รอบ -5.2% (เทียบ SPY -3.8 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "PG",
+   "reportDate": "2026-11-16",
+   "action": "watch",
+   "returnPct": 0.48,
+   "vsSpyPct": 1.88,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "30 รอบ +0.5% (เทียบ SPY +1.9 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "SLB",
+   "reportDate": "2026-11-16",
+   "action": "watch",
+   "returnPct": -6.01,
+   "vsSpyPct": -4.61,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "30 รอบ -6.0% (เทียบ SPY -4.6 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "NVO",
+   "reportDate": "2026-11-16",
+   "action": "watch",
+   "returnPct": -4.25,
+   "vsSpyPct": -2.86,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "30 รอบ -4.2% (เทียบ SPY -2.9 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "DG",
+   "reportDate": "2026-11-16",
+   "action": "watch",
+   "returnPct": 4.22,
+   "vsSpyPct": 5.61,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "30 รอบ +4.2% (เทียบ SPY +5.6 จุด) · คงเดิม right: blind ให้ unlucky เพราะหุ้นขึ้นเกิน SPY ราว 5–8 จุดโดยไม่มีเรา แต่สำหรับหุ้นที่ไม่ได้ซื้อ ทีมใช้เกณฑ์พลาดเกินราว 10 จุด การพลาดหุ้นขึ้นไม่เสียเงิน และเหตุผลตอนไม่ซื้อยังสมเหตุผล"
+  },
+  {
+   "ticker": "CNQ",
+   "reportDate": "2026-11-16",
+   "action": "watch",
+   "returnPct": -3.9,
+   "vsSpyPct": -2.51,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "30 รอบ -3.9% (เทียบ SPY -2.5 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-11-23",
+   "action": "hold",
+   "returnPct": -6.11,
+   "vsSpyPct": -7.12,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "25 รอบ -6.1% (เทียบ SPY -7.1 จุด) · คงเดิม unlucky ตรงกับ blind · ถือไม่เติมหลังปิดต่ำกว่าจุดทบทวน $337.90 ทบทวนเรื่องแล้วไม่พัง (ยอดขาย ต.ค. +59.7%) ตอนนี้ยังยืนยันได้: ยอดขาย พ.ย. +64% และประกาศโรงงาน 2nm แห่งที่ 3 ในเท็กซัส 17 ธ.ค. (TSMC PR) ราคาแพ้ SPY ตามหุ้น AI ทั้งกลุ่มและร่างกฎหมายคุมส่งออกชิป 20–21 ธ.ค. เหตุผลถูก ผลแย่จากสิ่งที่รู้ไม่ได้ ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-11-23",
+   "action": "hold",
+   "returnPct": 3.99,
+   "vsSpyPct": 2.98,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +4.0% (เทียบ SPY +3.0 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-11-23",
+   "action": "hold",
+   "returnPct": 15.02,
+   "vsSpyPct": 14.01,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +15.0% (เทียบ SPY +14.0 จุด) · คงเดิม right ตรงกับ blind · ถือ ห้ามเติม ตอนห่างจุดทบทวนแค่ 4% ไม่ขายที่ก้น จากนั้น +20.1% ได้ข่าวดีจริง: ขายไฟนิวเคลียร์ Beaver Valley ให้ Amazon 20 ปี (21 ธ.ค.) และขายกำลังผลิตในการประมูล PJM (8-K 22 ธ.ค.) ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-11-23",
+   "action": "hold",
+   "returnPct": 3.85,
+   "vsSpyPct": 2.84,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +3.9% (เทียบ SPY +2.8 จุด) · คงเดิม right ตรงกับ blind · ถือไม่เติมเพราะเทคใกล้เพดาน เรื่องไม่เปลี่ยน (ลูกค้าใหม่ Vertex Hospitality 17 ธ.ค.) ชนะ SPY 3.4 จุด ตรงกับ blind"
+  },
+  {
+   "ticker": "CI",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": -2.3,
+   "vsSpyPct": -3.31,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ -2.3% (เทียบ SPY -3.3 จุด) · คงเดิม right ตรงกับ blind · ตัวเลขผ่านแต่ไม่ซื้อเพราะ stage 3 ไม่มีหลักฐานว่าเรื่องเร่งขึ้น จากนั้นทำจุดต่ำ 52 สัปดาห์ $250.88 (15 ธ.ค.) แพ้ SPY 4.6 จุด การรอจังหวะตามหลัก Weinstein ถูก ตรงกับ blind"
+  },
+  {
+   "ticker": "UTHR",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": -1.15,
+   "vsSpyPct": -2.17,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ -1.1% (เทียบ SPY -2.2 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "NBIX",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": 1.52,
+   "vsSpyPct": 0.5,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +1.5% (เทียบ SPY +0.5 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": -1.02,
+   "vsSpyPct": -2.03,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ -1.0% (เทียบ SPY -2.0 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "PG",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": 2.51,
+   "vsSpyPct": 1.49,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +2.5% (เทียบ SPY +1.5 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": -0.96,
+   "vsSpyPct": -1.98,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ -1.0% (เทียบ SPY -2.0 จุด) · คงเดิม right ตรงกับ blind · ไม่ซื้อเพราะสินค้าคงคลังโต 29% ขณะรายได้โต 5% (ธงแดง Lynch) และคุ้มเสี่ยง 1:1.5 แพ้ SPY 2.2 จุด ตรงกับ blind"
+  },
+  {
+   "ticker": "NVO",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": 1.76,
+   "vsSpyPct": 0.75,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +1.8% (เทียบ SPY +0.8 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "DG",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": 5.77,
+   "vsSpyPct": 4.75,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +5.8% (เทียบ SPY +4.8 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "CORT",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": 17.84,
+   "vsSpyPct": 16.83,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "25 รอบ +17.8% (เทียบ SPY +16.8 จุด) · คงเดิม unlucky ตรงกับ blind · ไม่ซื้อเพราะใกล้ stage 4 (ห้ามซื้อ) และรอ FDA 17 ธ.ค. จากนั้น +21.8% (ชนะ SPY 19.3 จุด) แม้ FDA เลื่อนการพิจารณาเป็น มี.ค. 2027 (11 ธ.ค.) การไม่ซื้อใน stage 4 เป็นกฎ ไม่ใช่ข้อบกพร่อง พลาดกำไรจากสิ่งที่รู้ไม่ได้ ตรงกับ blind"
+  },
+  {
+   "ticker": "CNQ",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": 5.83,
+   "vsSpyPct": 4.82,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +5.8% (เทียบ SPY +4.8 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "SLB",
+   "reportDate": "2026-11-23",
+   "action": "watch",
+   "returnPct": 1.97,
+   "vsSpyPct": 0.96,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "25 รอบ +2.0% (เทียบ SPY +1.0 จุด) · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-11-30",
+   "action": "hold",
+   "returnPct": -6.57,
+   "vsSpyPct": -6.11,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "21 รอบ -6.6% (เทียบ SPY -6.1 จุด) · เปลี่ยนจาก too-early เป็น unlucky: ครบ 20 รอบ: ถือไม่เติม (L009) เรื่องไม่เปลี่ยน ยอดขาย ต.ค. +59.7% แต่แพ้ SPY 6.1 จุดจากการขายหุ้นชิปทั้งกลุ่มและกฎหมายคุมส่งออก ไม่ใช่ข่าว TSMC เอง เหตุผลดีผลแย่ ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-11-30",
+   "action": "hold",
+   "returnPct": -1.59,
+   "vsSpyPct": -1.13,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "21 รอบ -1.6% (เทียบ SPY -1.1 จุด) · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: ถือไม่เติมหลังร่างกฎ CRUSH ไม่ขายที่ก้น ต่อมาไกด์ปี 2027 > $23.50 และศาลยกฟ้องคดีแพ่ง DOJ แพ้ SPY แค่ 1.1 จุด blind ให้ unlucky จากผลที่แพ้เล็กน้อย แต่ส่วนต่างนี้คือเสียงรบกวน และเรื่องที่รอ (ไกด์) ออกมาตามที่ถือไว้"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-11-30",
+   "action": "hold",
+   "returnPct": 12.3,
+   "vsSpyPct": 12.76,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "21 รอบ +12.3% (เทียบ SPY +12.8 จุด) · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: ถือใน stage 4 ไม่ขายที่ก้น ไม่เติม (L009) แล้วได้สัญญา Amazon และผล PJM ชนะ SPY 12.8 จุด ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-11-30",
+   "action": "hold",
+   "returnPct": -1.58,
+   "vsSpyPct": -1.12,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "21 รอบ -1.6% (เทียบ SPY -1.1 จุด) · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: ถือไม่เติม ไม่ลดเพราะคุ้มเสี่ยงต่ำตามกฎ 26 ต.ค. ไม่มีข่าวลบ แพ้ SPY 1.1 จุดเป็นเสียงรบกวน blind ให้ unlucky จากผล แต่เหตุผลดีและผลใกล้ตลาด"
+  },
+  {
+   "ticker": "CI",
+   "reportDate": "2026-11-30",
+   "action": "watch",
+   "returnPct": -2.6,
+   "vsSpyPct": -2.14,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "21 รอบ -2.6% (เทียบ SPY -2.1 จุด) · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: รอ stage 2 หรือไกด์ แทนการซื้อ stage 3 CI แพ้ SPY 2.1 จุด การรอถูก ตรงกับ blind"
+  },
+  {
+   "ticker": "DUOL",
+   "reportDate": "2026-11-30",
+   "action": "watch",
+   "returnPct": 12.75,
+   "vsSpyPct": 13.2,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "21 รอบ +12.8% (เทียบ SPY +13.2 จุด) · เปลี่ยนจาก too-early เป็น unlucky: ครบ 20 รอบ: ไม่ซื้อเพราะ Lynch ratio 0.85 < 1 และเป้าต่ำกว่าราคา ตามกฎหุ้นโตเร็ว แต่ขึ้นเกิน SPY 13.2 จุด เหตุผลตามกฎ ผลพลาด ตรงกับ blind"
+  },
+  {
+   "ticker": "HQY",
+   "reportDate": "2026-11-30",
+   "action": "watch",
+   "returnPct": 8.89,
+   "vsSpyPct": 9.34,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "21 รอบ +8.9% (เทียบ SPY +9.3 จุด) · เปลี่ยนจาก too-early เป็น unlucky: ครบ 20 รอบ: รองบ 1 ธ.ค. ก่อนตั้งระดับ (L003 L012) สมเหตุผล แต่ขึ้นเกิน SPY 9.3 จุด ตรงกับ blind"
+  },
+  {
+   "ticker": "DG",
+   "reportDate": "2026-11-30",
+   "action": "watch",
+   "returnPct": 2.86,
+   "vsSpyPct": 3.31,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "21 รอบ +2.9% (เทียบ SPY +3.3 จุด) · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: รองบ 3 ธ.ค. ก่อนซื้อ (L003) พลาดแค่ 3.3 จุด และหลังงบหุ้นลง 3% วันงบ ตรงกับ blind"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-11-30",
+   "action": "watch",
+   "returnPct": -2.4,
+   "vsSpyPct": -1.95,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "21 รอบ -2.4% (เทียบ SPY -1.9 จุด) · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: ไม่ซื้อใกล้แนวต้าน (L006) PEP แพ้ SPY 1.9 จุด มีข่าวบอร์ดพิจารณาเปลี่ยน CEO ตรงกับ blind"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-11-30",
+   "action": "watch",
+   "returnPct": -2.19,
+   "vsSpyPct": -1.74,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "21 รอบ -2.2% (เทียบ SPY -1.7 จุด) · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: ไม่ซื้อเพราะสินค้าคงคลัง +29% ขณะรายได้ +2% (ธงแดง Lynch) และอย่าไล่ (L006) แพ้ SPY 1.7 จุด ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-07",
+   "action": "hold",
+   "returnPct": 0.17,
+   "vsSpyPct": -1,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ +0.2% (เทียบ SPY -1.0 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-07",
+   "action": "hold",
+   "returnPct": -2.54,
+   "vsSpyPct": -3.71,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ -2.5% (เทียบ SPY -3.7 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-07",
+   "action": "hold",
+   "returnPct": 10.27,
+   "vsSpyPct": 9.1,
+   "verdict": "too-early",
+   "blindVerdict": "right",
+   "note": "16 รอบ +10.3% (เทียบ SPY +9.1 จุด) · คงเดิม too-early: blind ให้ right จากข่าวสัญญา Amazon 20 ปี (21 ธ.ค.) และผล PJM แต่ยังไม่ถึง 20 รอบ และสัปดาห์นี้ VST ลง 6.8% (148.74→138.68) กลับเข้า stage 4 จึงยังไม่ตัดสินตามกติกา"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-07",
+   "action": "hold",
+   "returnPct": -2.94,
+   "vsSpyPct": -4.11,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ -2.9% (เทียบ SPY -4.1 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "CI",
+   "reportDate": "2026-12-07",
+   "action": "watch",
+   "returnPct": -2,
+   "vsSpyPct": -3.17,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ -2.0% (เทียบ SPY -3.2 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "HQY",
+   "reportDate": "2026-12-07",
+   "action": "watch",
+   "returnPct": 2.32,
+   "vsSpyPct": 1.15,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ +2.3% (เทียบ SPY +1.1 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "DG",
+   "reportDate": "2026-12-07",
+   "action": "watch",
+   "returnPct": 1.69,
+   "vsSpyPct": 0.52,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ +1.7% (เทียบ SPY +0.5 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "DUOL",
+   "reportDate": "2026-12-07",
+   "action": "watch",
+   "returnPct": 5,
+   "vsSpyPct": 3.83,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ +5.0% (เทียบ SPY +3.8 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "PG",
+   "reportDate": "2026-12-07",
+   "action": "watch",
+   "returnPct": -1.65,
+   "vsSpyPct": -2.83,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ -1.6% (เทียบ SPY -2.8 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-12-07",
+   "action": "watch",
+   "returnPct": 0.82,
+   "vsSpyPct": -0.35,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ +0.8% (เทียบ SPY -0.3 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-12-07",
+   "action": "watch",
+   "returnPct": 1.67,
+   "vsSpyPct": 0.5,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "16 รอบ +1.7% (เทียบ SPY +0.5 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-14",
+   "action": "hold",
+   "returnPct": 5.62,
+   "vsSpyPct": 1.01,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +5.6% (เทียบ SPY +1.0 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-14",
+   "action": "hold",
+   "returnPct": 11.66,
+   "vsSpyPct": 7.05,
+   "verdict": "too-early",
+   "blindVerdict": "right",
+   "note": "11 รอบ +11.7% (เทียบ SPY +7.0 จุด) · คงเดิม too-early: blind ให้ right จากข่าวสัญญา Amazon 20 ปี (21 ธ.ค.) และผล PJM แต่ยังไม่ถึง 20 รอบ และสัปดาห์นี้ VST ลง 6.8% (148.74→138.68) กลับเข้า stage 4 จึงยังไม่ตัดสินตามกติกา"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-14",
+   "action": "hold",
+   "returnPct": 3.91,
+   "vsSpyPct": -0.7,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +3.9% (เทียบ SPY -0.7 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-14",
+   "action": "hold",
+   "returnPct": 2.85,
+   "vsSpyPct": -1.77,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +2.9% (เทียบ SPY -1.8 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "CI",
+   "reportDate": "2026-12-14",
+   "action": "watch",
+   "returnPct": 3.46,
+   "vsSpyPct": -1.16,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +3.5% (เทียบ SPY -1.2 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "HQY",
+   "reportDate": "2026-12-14",
+   "action": "watch",
+   "returnPct": 3.52,
+   "vsSpyPct": -1.1,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +3.5% (เทียบ SPY -1.1 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "DG",
+   "reportDate": "2026-12-14",
+   "action": "watch",
+   "returnPct": 1.98,
+   "vsSpyPct": -2.64,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +2.0% (เทียบ SPY -2.6 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "DUOL",
+   "reportDate": "2026-12-14",
+   "action": "watch",
+   "returnPct": 5.99,
+   "vsSpyPct": 1.38,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +6.0% (เทียบ SPY +1.4 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "PG",
+   "reportDate": "2026-12-14",
+   "action": "watch",
+   "returnPct": 0.65,
+   "vsSpyPct": -3.96,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +0.7% (เทียบ SPY -4.0 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-12-14",
+   "action": "watch",
+   "returnPct": -0.02,
+   "vsSpyPct": -4.64,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ -0.0% (เทียบ SPY -4.6 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-12-14",
+   "action": "watch",
+   "returnPct": 5.11,
+   "vsSpyPct": 0.5,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +5.1% (เทียบ SPY +0.5 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "DXCM",
+   "reportDate": "2026-12-14",
+   "action": "watch",
+   "returnPct": 5.76,
+   "vsSpyPct": 1.15,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "11 รอบ +5.8% (เทียบ SPY +1.1 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-21",
+   "action": "hold",
+   "returnPct": -4.65,
+   "vsSpyPct": -4.4,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ -4.7% (เทียบ SPY -4.4 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind · คุ้มเสี่ยงที่ราคา 24 ธ.ค. $348.11 = 1:3.0 จุดทบทวนห่าง 17.6% เป้า $532 ยังพึ่งเป้าเฉลี่ยและ EPS จากประชุมก่อน"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-21",
+   "action": "hold",
+   "returnPct": -4.31,
+   "vsSpyPct": -4.06,
+   "verdict": "too-early",
+   "blindVerdict": "right",
+   "note": "6 รอบ -4.3% (เทียบ SPY -4.1 จุด) · คงเดิม too-early: blind ให้ right จากข่าวสัญญา Amazon 20 ปี (21 ธ.ค.) และผล PJM แต่ยังไม่ถึง 20 รอบ และสัปดาห์นี้ VST ลง 6.8% (148.74→138.68) กลับเข้า stage 4 จึงยังไม่ตัดสินตามกติกา"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-21",
+   "action": "hold",
+   "returnPct": 0.81,
+   "vsSpyPct": 1.06,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +0.8% (เทียบ SPY +1.1 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind · คุ้มเสี่ยงที่ราคา 24 ธ.ค. $34.37 เหลือ 1:0.6 (เป้า $38.35 ห่างแค่ 11.6%) ต่ำกว่า 1:1 เพราะราคาขึ้นเข้าหาเป้า ตามกฎไม่ใช่เหตุให้ลด เป้าจะขยับเมื่องบไตรมาส 4 (ก.พ.) ยืนยันการเติบโต"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-21",
+   "action": "hold",
+   "returnPct": 0.22,
+   "vsSpyPct": 0.48,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +0.2% (เทียบ SPY +0.5 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind · คุ้มเสี่ยงที่ราคา 24 ธ.ค. $350.35 = 1:2.8 จุดทบทวนห่าง 12.7%"
+  },
+  {
+   "ticker": "CI",
+   "reportDate": "2026-12-21",
+   "action": "watch",
+   "returnPct": 1.39,
+   "vsSpyPct": 1.64,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +1.4% (เทียบ SPY +1.6 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "HQY",
+   "reportDate": "2026-12-21",
+   "action": "watch",
+   "returnPct": 2.34,
+   "vsSpyPct": 2.6,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +2.3% (เทียบ SPY +2.6 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "DG",
+   "reportDate": "2026-12-21",
+   "action": "watch",
+   "returnPct": 2.11,
+   "vsSpyPct": 2.36,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +2.1% (เทียบ SPY +2.4 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "DUOL",
+   "reportDate": "2026-12-21",
+   "action": "watch",
+   "returnPct": -3.57,
+   "vsSpyPct": -3.32,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ -3.6% (เทียบ SPY -3.3 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "PG",
+   "reportDate": "2026-12-21",
+   "action": "watch",
+   "returnPct": 0.46,
+   "vsSpyPct": 0.71,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +0.5% (เทียบ SPY +0.7 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-12-21",
+   "action": "watch",
+   "returnPct": 1.43,
+   "vsSpyPct": 1.68,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +1.4% (เทียบ SPY +1.7 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-12-21",
+   "action": "watch",
+   "returnPct": 3.56,
+   "vsSpyPct": 3.82,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +3.6% (เทียบ SPY +3.8 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "DXCM",
+   "reportDate": "2026-12-21",
+   "action": "watch",
+   "returnPct": 2.14,
+   "vsSpyPct": 2.4,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "6 รอบ +2.1% (เทียบ SPY +2.4 จุด) · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-28",
+   "action": "hold",
+   "returnPct": -1.91,
+   "vsSpyPct": -0.7,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "2 รอบ -1.9% (เทียบ SPY -0.7 จุด) · เพิ่ง 2 รอบ ยังไม่ตัดสิน ตรงกับ blind · กระบวนการ: ขยับเป้าเป็น $550 ตามเป้าเฉลี่ยต่ำสุด (TipRanks) ต่ำกว่ามูลค่า Lynch $585 ถูกวิธี แต่คงจุดทบทวนเก่า $286.84 ทั้งที่สูตรให้ $311.06 (ลึก 17.6% ยังในเพดาน 20%) สัปดาห์นี้กฎหมายคุมส่งออกมีผล 1 ม.ค. โดยไม่ลงนาม ไม่มีข้อจำกัด TSMC โดยตรง ไม่เข้า sellIf"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-28",
+   "action": "hold",
+   "returnPct": -3.72,
+   "vsSpyPct": -2.51,
+   "verdict": "too-early",
+   "blindVerdict": "right",
+   "note": "2 รอบ -3.7% (เทียบ SPY -2.5 จุด) · ยังไม่ตัดสิน: blind ให้ right จากข่าว Amazon แต่ข่าวนั้นเกิดก่อนการประชุม 28 ธ.ค. จึงไม่ได้ตัดสินการถือครั้งนี้ และเพิ่ง 2 รอบ −3.7% (แพ้ SPY 2.5 จุด) ราคาลงโดยไม่พบข่าวบริษัทใหม่ ปิด 30 ธ.ค. กลับเข้า stage 4 ประชุมหน้าต้องเขียน review ตามกติกา"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-28",
+   "action": "hold",
+   "returnPct": -0.97,
+   "vsSpyPct": 0.25,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "2 รอบ -1.0% (เทียบ SPY +0.2 จุด) · เพิ่ง 2 รอบ ยังไม่ตัดสิน ตรงกับ blind · คุ้มเสี่ยงที่ปิด 31 ธ.ค. 1:0.9 ใกล้ 1:1 เพราะราคาใกล้เป้า (ไม่ใช่เหตุให้ลดตามกฎ) เป้า $38.35 จะขยับเมื่องบไตรมาส 4 ยืนยัน"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-28",
+   "action": "hold",
+   "returnPct": -1.61,
+   "vsSpyPct": -0.39,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "2 รอบ -1.6% (เทียบ SPY -0.4 จุด) · เพิ่ง 2 รอบ ยังไม่ตัดสิน ตรงกับ blind · ลดเป้าตามเป้าเฉลี่ยต่ำสุดใหม่ ถูกวิธี ยังไม่พบข่าวใหม่ที่แตะ sellIf รองบ 15 ม.ค."
+  },
+  {
+   "ticker": "CI",
+   "reportDate": "2026-12-28",
+   "action": "watch",
+   "returnPct": -0.45,
+   "vsSpyPct": 0.76,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "2 รอบ -0.5% (เทียบ SPY +0.8 จุด) · เพิ่ง 2 รอบ ยังไม่ตัดสิน ตรงกับ blind · รอ stage 2 ทั้งที่ตัวเลขผ่าน สอดคล้องกติกา stage 3"
+  },
+  {
+   "ticker": "PEP",
+   "reportDate": "2026-12-28",
+   "action": "watch",
+   "returnPct": -1.81,
+   "vsSpyPct": -0.6,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "2 รอบ -1.8% (เทียบ SPY -0.6 จุด) · เพิ่ง 2 รอบ ยังไม่ตัดสิน ตรงกับ blind · ราคาสูงกว่าเป้าเฉลี่ย ไม่ซื้อถูก"
+  },
+  {
+   "ticker": "DG",
+   "reportDate": "2026-12-28",
+   "action": "watch",
+   "returnPct": -1.73,
+   "vsSpyPct": -0.52,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "2 รอบ -1.7% (เทียบ SPY -0.5 จุด) · เพิ่ง 2 รอบ ยังไม่ตัดสิน ตรงกับ blind · ไม่ไล่ใกล้จุดสูงที่ RSI อ่อน (L006) หลังประชุม DG ทำจุดสูงใหม่ $144.42 (28 ธ.ค.) แล้วย่อเป็น $141.92 (30 ธ.ค.) สอดคล้องกับ L006 แต่เพียง 2 รอบและตลาดลงด้วย ไม่นับเป็นการยืนยัน"
+  },
+  {
+   "ticker": "ADMA",
+   "reportDate": "2026-12-28",
+   "action": "watch",
+   "returnPct": -0.59,
+   "vsSpyPct": 0.62,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "2 รอบ -0.6% (เทียบ SPY +0.6 จุด) · เพิ่ง 2 รอบ ยังไม่ตัดสิน ตรงกับ blind · คุ้มเสี่ยง 1:1.2 ไม่ถึง 1:2 ไม่ซื้อถูกตามกฎ"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-11-18",
+   "action": "hold",
+   "returnPct": -5.09,
+   "vsSpyPct": -4.98,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "29 รอบ -5.1% (เทียบ SPY -5.0 จุด) · เช็ก 18/11 ให้ watch · คงเดิม unlucky ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-11-18",
+   "action": "hold",
+   "returnPct": 12.06,
+   "vsSpyPct": 12.17,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "29 รอบ +12.1% (เทียบ SPY +12.2 จุด) · เช็ก 18/11 ให้ watch · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-11-18",
+   "action": "hold",
+   "returnPct": 0.21,
+   "vsSpyPct": 0.32,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "29 รอบ +0.2% (เทียบ SPY +0.3 จุด) · เช็ก 18/11 ให้ ok · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-11-25",
+   "action": "hold",
+   "returnPct": -2.24,
+   "vsSpyPct": -4.02,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "24 รอบ -2.2% (เทียบ SPY -4.0 จุด) · เช็ก 25/11 ให้ watch · คงเดิม unlucky ตรงกับ blind · เช็ก 25 พ.ย. ให้ watch ไม่ขาย: เรื่องไม่พัง (ไกด์ไตรมาส 4 ยังอยู่ ยอดขาย พ.ย. +64% ภายหลัง) แต่แพ้ SPY 3.6 จุดตามหุ้น AI และข่าวร่างกฎหมายคุมส่งออก เหตุผลถูก ผลแย่ ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-11-25",
+   "action": "hold",
+   "returnPct": 18.03,
+   "vsSpyPct": 16.24,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "24 รอบ +18.0% (เทียบ SPY +16.2 จุด) · เช็ก 25/11 ให้ watch · คงเดิม right ตรงกับ blind · เช็ก 25 พ.ย. ให้ watch ไม่ขายทั้งที่ห่างจุดทบทวน 9.1% จากนั้น +23.2% ได้ข่าว Amazon และ PJM ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-11-25",
+   "action": "hold",
+   "returnPct": 2.23,
+   "vsSpyPct": 0.44,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "24 รอบ +2.2% (เทียบ SPY +0.4 จุด) · เช็ก 25/11 ให้ watch · คงเดิม right ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-11-25",
+   "action": "hold",
+   "returnPct": 0.09,
+   "vsSpyPct": -1.69,
+   "verdict": "right",
+   "blindVerdict": "unlucky",
+   "note": "24 รอบ +0.1% (เทียบ SPY -1.7 จุด) · เช็ก 25/11 ให้ ok · คงเดิม right: blind ให้ unlucky เพราะแพ้ SPY 1.7 จุด แต่ไม่มีข่าวลบ เรื่องยังอยู่ ส่วนต่างระดับนี้คือเสียงรบกวน เช็กถือต่อเป็นการตัดสินที่ถูก"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-02",
+   "action": "hold",
+   "returnPct": -6.57,
+   "vsSpyPct": -5.56,
+   "verdict": "unlucky",
+   "blindVerdict": "unlucky",
+   "note": "20 รอบ -6.6% (เทียบ SPY -5.6 จุด) · เช็ก 02/12 ให้ watch · เปลี่ยนจาก too-early เป็น unlucky: ครบ 20 รอบ: เช็กไม่ขายเพราะไม่มีข่าวลดเป้ารายได้ ถูกตามกติกา แต่แพ้ SPY 5.6 จุดจากหุ้นชิปทั้งกลุ่ม เหตุผลดีผลแย่ ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-02",
+   "action": "hold",
+   "returnPct": 12.3,
+   "vsSpyPct": 13.31,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "20 รอบ +12.3% (เทียบ SPY +13.3 จุด) · เช็ก 02/12 ให้ watch · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: เช็กไม่ขายใน stage 4 เพราะข่าวเท็กซัสยังไม่ใช่กฎหมาย ชนะ SPY 13.3 จุด ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-02",
+   "action": "hold",
+   "returnPct": -1.59,
+   "vsSpyPct": -0.58,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "20 รอบ -1.6% (เทียบ SPY -0.6 จุด) · เช็ก 02/12 ให้ watch · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: เช็กถือต่อเพราะไม่มีการลดไกด์ แพ้ SPY แค่ 0.6 จุด ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-02",
+   "action": "hold",
+   "returnPct": -1.58,
+   "vsSpyPct": -0.57,
+   "verdict": "right",
+   "blindVerdict": "right",
+   "note": "20 รอบ -1.6% (เทียบ SPY -0.6 จุด) · เช็ก 02/12 ให้ ok · เปลี่ยนจาก too-early เป็น right: ครบ 20 รอบ: เช็กให้ ok ไม่มีข่าวลบ ผลใกล้ SPY ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-09",
+   "action": "hold",
+   "returnPct": 1.11,
+   "vsSpyPct": 0.11,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "15 รอบ +1.1% (เทียบ SPY +0.1 จุด) · เช็ก 09/12 ให้ watch · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-09",
+   "action": "hold",
+   "returnPct": 8.72,
+   "vsSpyPct": 7.72,
+   "verdict": "too-early",
+   "blindVerdict": "right",
+   "note": "15 รอบ +8.7% (เทียบ SPY +7.7 จุด) · เช็ก 09/12 ให้ watch · คงเดิม too-early: blind ให้ right จากข่าวสัญญา Amazon 20 ปี (21 ธ.ค.) และผล PJM แต่ยังไม่ถึง 20 รอบ และสัปดาห์นี้ VST ลง 6.8% (148.74→138.68) กลับเข้า stage 4 จึงยังไม่ตัดสินตามกติกา"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-09",
+   "action": "hold",
+   "returnPct": -3.34,
+   "vsSpyPct": -4.34,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "15 รอบ -3.3% (เทียบ SPY -4.3 จุด) · เช็ก 09/12 ให้ watch · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-09",
+   "action": "hold",
+   "returnPct": -2.96,
+   "vsSpyPct": -3.96,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "15 รอบ -3.0% (เทียบ SPY -4.0 จุด) · เช็ก 09/12 ให้ ok · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-16",
+   "action": "hold",
+   "returnPct": 7.55,
+   "vsSpyPct": 1.3,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "10 รอบ +7.5% (เทียบ SPY +1.3 จุด) · เช็ก 16/12 ให้ watch · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-16",
+   "action": "hold",
+   "returnPct": 10.09,
+   "vsSpyPct": 3.84,
+   "verdict": "too-early",
+   "blindVerdict": "right",
+   "note": "10 รอบ +10.1% (เทียบ SPY +3.8 จุด) · เช็ก 16/12 ให้ watch · คงเดิม too-early: blind ให้ right จากข่าวสัญญา Amazon 20 ปี (21 ธ.ค.) และผล PJM แต่ยังไม่ถึง 20 รอบ และสัปดาห์นี้ VST ลง 6.8% (148.74→138.68) กลับเข้า stage 4 จึงยังไม่ตัดสินตามกติกา"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-16",
+   "action": "hold",
+   "returnPct": 3.48,
+   "vsSpyPct": -2.77,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "10 รอบ +3.5% (เทียบ SPY -2.8 จุด) · เช็ก 16/12 ให้ watch · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-16",
+   "action": "hold",
+   "returnPct": 8.56,
+   "vsSpyPct": 2.31,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "10 รอบ +8.6% (เทียบ SPY +2.3 จุด) · เช็ก 16/12 ให้ watch · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-23",
+   "action": "hold",
+   "returnPct": -1.65,
+   "vsSpyPct": -1.77,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "5 รอบ -1.6% (เทียบ SPY -1.8 จุด) · เช็ก 23/12 ให้ watch · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind · เช็กอ่านร่าง Export Controls Modernization Act (ผ่านสองสภา 20–21 ธ.ค.) ว่ายังไม่ใช่ sellIf เพราะยังไม่ลงนามและไม่จำกัด TSMC โดยตรง สมเหตุผล"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-23",
+   "action": "hold",
+   "returnPct": -3.87,
+   "vsSpyPct": -4.0,
+   "verdict": "too-early",
+   "blindVerdict": "right",
+   "note": "5 รอบ -3.9% (เทียบ SPY -4.0 จุด) · เช็ก 23/12 ให้ ok · คงเดิม too-early: blind ให้ right จากข่าวสัญญา Amazon 20 ปี (21 ธ.ค.) และผล PJM แต่ยังไม่ถึง 20 รอบ และสัปดาห์นี้ VST ลง 6.8% (148.74→138.68) กลับเข้า stage 4 จึงยังไม่ตัดสินตามกติกา"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-23",
+   "action": "hold",
+   "returnPct": 1.57,
+   "vsSpyPct": 1.44,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "5 รอบ +1.6% (เทียบ SPY +1.4 จุด) · เช็ก 23/12 ให้ watch · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-23",
+   "action": "hold",
+   "returnPct": 1.54,
+   "vsSpyPct": 1.41,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "5 รอบ +1.5% (เทียบ SPY +1.4 จุด) · เช็ก 23/12 ให้ ok · ยังไม่ถึง 20 รอบ เรื่องยังไม่เปลี่ยน ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "TSM",
+   "reportDate": "2026-12-30",
+   "action": "hold",
+   "returnPct": -0.35,
+   "vsSpyPct": 0.55,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "1 รอบ -0.3% (เทียบ SPY +0.6 จุด) · เช็ก 30/12 ให้ watch · เพิ่ง 1 รอบ ยังไม่ตัดสิน ตรงกับ blind · เช็กไม่ขายถูก (ไม่เข้า sellIf) แต่เขียนว่ากฎหมายคุมส่งออก \"ยังไม่ลงนาม กำหนด 2 ม.ค.\" จากแหล่ง 24 ธ.ค. ทั้งที่ 27–28 ธ.ค. มีรายงานแล้วว่าทรัมป์จะไม่ลงนามและให้เป็นกฎหมายเอง มีผล 1 ม.ค. (Crypto Briefing 28 ธ.ค.) ใช้สถานะวันชี้ขาดเก่า ยืนยัน L012"
+  },
+  {
+   "ticker": "VST",
+   "reportDate": "2026-12-30",
+   "action": "hold",
+   "returnPct": -2.95,
+   "vsSpyPct": -2.04,
+   "verdict": "too-early",
+   "blindVerdict": "right",
+   "note": "1 รอบ -3.0% (เทียบ SPY -2.0 จุด) · เช็ก 30/12 ให้ ok · ยังไม่ตัดสิน: blind ให้ right จากข่าว Amazon ที่เกิดก่อนเช็ก เพิ่ง 1 รอบ −3.0% ยังไม่ตัดสิน · เช็กให้ ok ถูกที่ไม่พบ sellIf แต่ไม่ได้รายงาน MACD ของ VST หลังวิ่ง +23% ในเดือนเดียวตาม L007 ทั้งที่ราคาเริ่มลง ตรวจ MACD จริงไม่ได้จากข้อมูลในรีโป"
+  },
+  {
+   "ticker": "TOST",
+   "reportDate": "2026-12-30",
+   "action": "hold",
+   "returnPct": 0.12,
+   "vsSpyPct": 1.02,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "1 รอบ +0.1% (เทียบ SPY +1.0 จุด) · เช็ก 30/12 ให้ ok · เพิ่ง 1 รอบ ยังไม่ตัดสิน ตรงกับ blind"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-12-30",
+   "action": "hold",
+   "returnPct": -1.23,
+   "vsSpyPct": -0.32,
+   "verdict": "too-early",
+   "blindVerdict": "too-early",
+   "note": "1 รอบ -1.2% (เทียบ SPY -0.3 จุด) · เช็ก 30/12 ให้ ok · เพิ่ง 1 รอบ ยังไม่ตัดสิน ตรงกับ blind · เช็กตรวจข่าวเครือข่ายโรงพยาบาลและค่าปรับ CMS $2 ล้านแล้วชั่งขนาดได้ถูก"
+  },
+  {
+   "ticker": "UNH",
+   "reportDate": "2026-11-18",
+   "action": "buy",
+   "returnPct": -0.12,
+   "vsSpyPct": -0.31,
+   "verdict": "wrong",
+   "blindVerdict": "right",
+   "note": "28 รอบ -0.1% (เทียบ SPY -0.3 จุด) · คงเดิม wrong: blind ให้ right เพราะได้ซื้อหลังร่วง 10% แล้วนิ่ง แต่การ fill เกิดในวันข่าวร้ายของทั้งกลุ่มโดยจุดทบทวนอยู่ห่างแค่ 1% (L011) ผลที่ทรงตัวไม่ลบข้อบกพร่องในกระบวนการ"
+  }
+ ],
+ "lessonChanges": [
+  {
+   "id": "L012",
+   "change": "confirmed",
+   "note": "กรณีใหม่คนละหุ้น (เดิม CORT และ VST): เช็ก 30 ธ.ค. อ้างว่ากฎหมายคุมส่งออกชิปยังรอลงนามถึง 2 ม.ค. จากแหล่ง 24 ธ.ค. ทั้งที่ 27 ธ.ค. ทรัมป์บอกว่าจะไม่ลงนามและไม่ veto และ 28 ธ.ค. รายงานว่ามีผลเอง 1 ม.ค. 2027 (Crypto Briefing 28 ธ.ค.) ข้อสรุปไม่ขาย TSM ยังถูก แต่สถานะวันชี้ขาดเก่า 2–3 วัน (เป็นกฎอยู่แล้ว)"
+  }
+ ],
+ "model": "claude-opus-5-5"
+}
